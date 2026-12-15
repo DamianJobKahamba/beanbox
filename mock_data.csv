@@ -1,0 +1,1101 @@
+record_id,period,roast,cadence,acquisition,grind,rating,delay_days,first_order,cancelled_after_box2
+1,Nov 2025,Medium,Monthly,Gift,Whole bean,4.1,3,30,1
+2,Nov 2026,Dark,Weekly,Discount code,Whole bean,3.4,1,28,0
+3,Mar 2026,Medium,Monthly,Organic,Whole bean,3.9,2,25,1
+4,Jun 2026,Medium,Weekly,Discount code,Ground,4.7,1,14,0
+5,Apr 2026,Light,Monthly,Discount code,Ground,4.0,0,27,1
+6,Aug 2026,Medium,Monthly,Organic,Whole bean,3.7,0,22,1
+7,Feb 2026,Light,Monthly,Discount code,Whole bean,3.9,2,34,0
+8,Apr 2025,Dark,Every 2 weeks,Gift,Ground,4.3,2,23,1
+9,Aug 2025,Light,Monthly,Organic,Ground,3.7,0,26,0
+10,Jul 2026,Dark,Every 2 weeks,Gift,Whole bean,4.1,2,10,1
+11,Jun 2025,Medium,Every 2 weeks,Organic,Ground,5.0,2,42,0
+12,Jan 2025,Medium,Every 2 weeks,Organic,Ground,3.1,2,14,0
+13,Jul 2026,Light,Every 2 weeks,Organic,Ground,3.5,1,28,0
+14,Feb 2026,Dark,Monthly,Organic,Ground,5.0,2,11,0
+15,May 2025,Medium,Every 2 weeks,Gift,Ground,5.0,0,10,0
+16,Jan 2025,Medium,Monthly,Discount code,Ground,4.1,0,21,0
+17,Apr 2026,Medium,Monthly,Organic,Whole bean,3.4,2,19,0
+18,Feb 2026,Medium,Monthly,Discount code,Ground,4.2,0,29,0
+19,Dec 2026,Medium,Monthly,Discount code,Ground,3.7,2,33,0
+20,Dec 2026,Light,Monthly,Discount code,Whole bean,3.5,2,12,0
+21,Jan 2025,Dark,Monthly,Organic,Whole bean,4.7,1,44,0
+22,Apr 2025,Light,Every 2 weeks,Gift,Ground,4.4,1,30,1
+23,Oct 2025,Medium,Weekly,Organic,Ground,4.9,4,25,1
+24,Oct 2026,Medium,Every 2 weeks,Organic,Ground,3.8,1,15,0
+25,Mar 2026,Dark,Every 2 weeks,Gift,Ground,3.7,3,26,1
+26,May 2025,Light,Weekly,Organic,Whole bean,3.8,1,23,1
+27,Dec 2025,Medium,Monthly,Gift,Whole bean,3.2,1,17,0
+28,May 2026,Medium,Every 2 weeks,Gift,Whole bean,4.6,1,10,0
+29,May 2026,Dark,Weekly,Organic,Ground,4.3,1,22,0
+30,Mar 2026,Dark,Monthly,Discount code,Ground,5.0,0,19,0
+31,Oct 2025,Light,Monthly,Gift,Ground,4.7,2,25,1
+32,Sep 2025,Light,Every 2 weeks,Organic,Ground,4.4,2,17,0
+33,Oct 2025,Dark,Monthly,Organic,Ground,4.0,3,13,0
+34,Apr 2025,Light,Monthly,Discount code,Whole bean,3.9,3,27,0
+35,Jun 2025,Dark,Monthly,Organic,Whole bean,4.5,0,20,1
+36,May 2025,Light,Monthly,Organic,Whole bean,3.6,0,17,0
+37,Jan 2025,Medium,Weekly,Gift,Whole bean,3.1,2,33,1
+38,Jun 2025,Medium,Monthly,Gift,Ground,3.9,2,12,1
+39,Apr 2026,Dark,Every 2 weeks,Discount code,Whole bean,4.0,3,29,1
+40,Dec 2026,Light,Monthly,Gift,Ground,3.5,2,25,0
+41,Jul 2026,Dark,Every 2 weeks,Gift,Ground,4.5,0,40,1
+42,Jan 2026,Medium,Every 2 weeks,Gift,Whole bean,3.0,2,40,0
+43,Sep 2025,Light,Every 2 weeks,Organic,Whole bean,4.8,1,10,0
+44,Mar 2025,Medium,Every 2 weeks,Discount code,Whole bean,3.1,2,21,0
+45,Mar 2025,Medium,Every 2 weeks,Discount code,Ground,3.8,1,15,0
+46,Apr 2026,Dark,Weekly,Organic,Ground,3.0,1,22,1
+47,Feb 2025,Dark,Every 2 weeks,Gift,Ground,3.7,0,16,1
+48,Jan 2025,Dark,Monthly,Discount code,Ground,4.0,2,25,0
+49,Jul 2026,Medium,Every 2 weeks,Organic,Whole bean,4.7,1,22,0
+50,Dec 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.4,1,30,1
+51,Mar 2025,Light,Monthly,Discount code,Whole bean,4.5,3,21,1
+52,Jun 2026,Medium,Monthly,Discount code,Whole bean,4.1,3,18,0
+53,Dec 2026,Medium,Weekly,Discount code,Ground,3.9,2,29,1
+54,May 2026,Medium,Every 2 weeks,Organic,Whole bean,3.4,3,31,1
+55,Apr 2026,Light,Monthly,Organic,Whole bean,3.8,3,11,1
+56,Nov 2025,Medium,Monthly,Discount code,Ground,4.1,1,29,1
+57,Nov 2026,Medium,Monthly,Gift,Ground,4.7,1,10,1
+58,Dec 2026,Medium,Monthly,Organic,Ground,4.4,1,10,0
+59,Feb 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,3,20,0
+60,Sep 2026,Medium,Every 2 weeks,Organic,Whole bean,3.4,1,11,1
+61,Apr 2025,Medium,Every 2 weeks,Gift,Ground,3.6,2,38,0
+62,Apr 2025,Medium,Monthly,Organic,Whole bean,3.1,0,29,0
+63,Apr 2026,Light,Every 2 weeks,Discount code,Whole bean,4.2,3,21,0
+64,Jun 2025,Light,Weekly,Discount code,Whole bean,4.8,0,11,0
+65,Feb 2026,Light,Every 2 weeks,Organic,Whole bean,4.2,0,10,0
+66,Mar 2026,Light,Monthly,Organic,Ground,3.5,2,21,1
+67,May 2025,Medium,Monthly,Discount code,Whole bean,4.1,1,29,0
+68,Mar 2026,Medium,Every 2 weeks,Organic,Ground,4.7,1,19,0
+69,Jul 2025,Light,Every 2 weeks,Discount code,Ground,3.8,2,22,0
+70,Feb 2025,Light,Monthly,Organic,Ground,5.0,3,25,1
+71,May 2025,Medium,Monthly,Discount code,Ground,4.2,3,23,1
+72,Oct 2026,Dark,Weekly,Gift,Ground,4.7,2,33,0
+73,Jan 2025,Medium,Monthly,Organic,Ground,3.7,2,12,0
+74,Nov 2026,Dark,Monthly,Gift,Whole bean,4.2,2,29,1
+75,Mar 2026,Medium,Weekly,Organic,Whole bean,3.6,2,12,1
+76,Jan 2026,Light,Every 2 weeks,Gift,Ground,4.9,0,25,0
+77,Sep 2025,Light,Every 2 weeks,Discount code,Ground,4.9,2,27,0
+78,Mar 2026,Dark,Weekly,Discount code,Whole bean,4.0,1,25,1
+79,Jul 2026,Medium,Weekly,Discount code,Ground,5.0,6,22,1
+80,Mar 2026,Medium,Every 2 weeks,Gift,Whole bean,5.0,1,24,0
+81,Dec 2026,Light,Monthly,Discount code,Ground,4.5,0,17,0
+82,Sep 2025,Dark,Every 2 weeks,Gift,Ground,3.5,0,18,1
+83,Aug 2026,Dark,Weekly,Organic,Ground,3.6,2,17,1
+84,Mar 2026,Dark,Monthly,Gift,Whole bean,3.8,0,19,1
+85,Apr 2025,Medium,Weekly,Organic,Ground,5.0,0,12,0
+86,May 2025,Light,Every 2 weeks,Gift,Whole bean,4.4,0,15,0
+87,Oct 2026,Light,Every 2 weeks,Discount code,Ground,4.9,2,24,1
+88,Aug 2025,Medium,Monthly,Organic,Ground,4.7,1,27,0
+89,Dec 2025,Medium,Monthly,Gift,Ground,4.2,1,34,0
+90,Dec 2025,Medium,Every 2 weeks,Gift,Ground,4.6,0,24,0
+91,Dec 2025,Dark,Monthly,Organic,Whole bean,4.2,2,10,1
+92,Apr 2025,Medium,Every 2 weeks,Organic,Whole bean,2.9,2,10,0
+93,Nov 2025,Medium,Every 2 weeks,Discount code,Ground,4.5,0,18,0
+94,Jul 2026,Light,Every 2 weeks,Discount code,Whole bean,3.7,1,32,1
+95,Feb 2025,Medium,Every 2 weeks,Gift,Ground,4.3,0,12,0
+96,Feb 2025,Dark,Weekly,Gift,Ground,3.4,3,18,1
+97,Jan 2026,Medium,Weekly,Organic,Whole bean,5.0,0,18,0
+98,Jan 2026,Light,Monthly,Organic,Whole bean,4.0,2,35,0
+99,Dec 2026,Light,Monthly,Discount code,Whole bean,4.2,4,12,0
+100,Mar 2025,Light,Every 2 weeks,Discount code,Whole bean,4.3,3,31,0
+101,Jun 2026,Medium,Monthly,Gift,Whole bean,4.0,2,33,1
+102,Dec 2025,Medium,Monthly,Discount code,Ground,3.8,1,19,0
+103,Oct 2026,Dark,Monthly,Gift,Ground,3.6,2,23,1
+104,Apr 2025,Light,Monthly,Discount code,Ground,3.9,2,18,1
+105,Jan 2025,Light,Weekly,Organic,Ground,4.1,2,18,0
+106,Oct 2026,Dark,Monthly,Gift,Whole bean,5.0,1,27,0
+107,May 2025,Dark,Monthly,Gift,Whole bean,4.2,4,19,0
+108,Mar 2025,Medium,Monthly,Gift,Whole bean,3.6,3,10,0
+109,Nov 2026,Medium,Weekly,Discount code,Whole bean,3.9,3,31,1
+110,Mar 2025,Medium,Monthly,Gift,Whole bean,4.7,1,18,1
+111,Nov 2026,Medium,Every 2 weeks,Organic,Whole bean,4.4,1,44,0
+112,Jul 2026,Medium,Monthly,Organic,Ground,3.2,0,10,0
+113,Mar 2026,Medium,Every 2 weeks,Organic,Whole bean,3.1,2,25,1
+114,Aug 2026,Medium,Monthly,Gift,Whole bean,3.8,0,17,0
+115,Apr 2026,Light,Every 2 weeks,Gift,Ground,4.9,1,38,0
+116,Oct 2025,Dark,Monthly,Organic,Ground,4.4,1,10,0
+117,Sep 2026,Medium,Every 2 weeks,Organic,Ground,3.6,3,25,1
+118,Sep 2025,Light,Monthly,Organic,Whole bean,3.2,1,36,0
+119,Feb 2025,Light,Every 2 weeks,Discount code,Ground,3.5,1,20,1
+120,Nov 2026,Medium,Every 2 weeks,Organic,Whole bean,3.4,0,37,1
+121,Aug 2026,Light,Every 2 weeks,Discount code,Whole bean,3.6,2,27,1
+122,Feb 2026,Dark,Monthly,Organic,Whole bean,4.7,0,29,0
+123,Nov 2025,Medium,Every 2 weeks,Organic,Ground,5.0,2,15,0
+124,Jul 2025,Medium,Monthly,Gift,Whole bean,2.3,4,25,1
+125,Sep 2025,Light,Monthly,Organic,Whole bean,4.1,0,20,1
+126,Nov 2025,Dark,Monthly,Gift,Whole bean,5.0,2,21,0
+127,Nov 2026,Dark,Weekly,Organic,Ground,5.0,4,19,0
+128,Feb 2026,Light,Weekly,Discount code,Whole bean,3.7,2,26,0
+129,Aug 2025,Medium,Weekly,Gift,Ground,3.9,1,17,1
+130,Jul 2025,Medium,Weekly,Gift,Whole bean,4.2,1,22,1
+131,May 2025,Light,Monthly,Gift,Ground,4.1,2,18,1
+132,Mar 2026,Medium,Every 2 weeks,Gift,Ground,4.7,2,10,0
+133,Oct 2025,Medium,Every 2 weeks,Organic,Ground,4.6,3,21,1
+134,Dec 2026,Medium,Every 2 weeks,Organic,Whole bean,2.8,3,29,1
+135,Dec 2025,Light,Every 2 weeks,Organic,Ground,3.1,0,38,1
+136,Sep 2025,Light,Monthly,Discount code,Whole bean,4.4,1,23,0
+137,Aug 2025,Dark,Every 2 weeks,Organic,Whole bean,5.0,1,16,0
+138,Dec 2025,Light,Monthly,Discount code,Ground,3.7,2,21,1
+139,Nov 2026,Medium,Weekly,Organic,Ground,4.2,2,28,1
+140,Apr 2025,Light,Every 2 weeks,Gift,Ground,4.3,2,31,0
+141,Mar 2025,Medium,Every 2 weeks,Organic,Ground,2.9,0,19,0
+142,Sep 2026,Medium,Monthly,Discount code,Ground,3.7,1,14,0
+143,Nov 2025,Dark,Every 2 weeks,Gift,Whole bean,4.1,2,25,0
+144,Nov 2026,Dark,Every 2 weeks,Discount code,Whole bean,3.7,2,17,1
+145,Feb 2026,Light,Weekly,Discount code,Whole bean,5.0,2,24,0
+146,Mar 2026,Medium,Monthly,Organic,Ground,3.8,3,10,1
+147,Dec 2025,Medium,Every 2 weeks,Organic,Ground,4.3,0,21,0
+148,Feb 2025,Medium,Every 2 weeks,Gift,Whole bean,4.1,0,21,0
+149,Feb 2026,Medium,Every 2 weeks,Gift,Ground,3.5,1,25,1
+150,Jun 2025,Dark,Every 2 weeks,Gift,Ground,4.5,2,16,1
+151,Feb 2026,Medium,Monthly,Gift,Whole bean,4.5,0,28,0
+152,Jan 2026,Medium,Weekly,Gift,Ground,5.0,0,11,0
+153,Oct 2025,Medium,Monthly,Discount code,Whole bean,4.6,2,31,0
+154,May 2026,Medium,Every 2 weeks,Organic,Ground,3.6,3,17,0
+155,Nov 2025,Dark,Every 2 weeks,Organic,Ground,5.0,3,16,0
+156,Jul 2025,Light,Monthly,Organic,Whole bean,5.0,0,38,0
+157,May 2026,Light,Every 2 weeks,Discount code,Whole bean,3.8,2,29,0
+158,Dec 2025,Medium,Monthly,Discount code,Whole bean,4.1,0,29,1
+159,Jul 2025,Medium,Weekly,Discount code,Whole bean,4.3,4,22,0
+160,Dec 2025,Light,Monthly,Organic,Ground,3.5,1,37,1
+161,Sep 2026,Medium,Monthly,Organic,Whole bean,3.9,2,21,0
+162,Jul 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.5,0,16,0
+163,Sep 2025,Medium,Monthly,Gift,Ground,5.0,3,31,1
+164,Aug 2025,Medium,Monthly,Discount code,Ground,3.1,0,22,0
+165,Aug 2025,Medium,Every 2 weeks,Organic,Whole bean,3.5,3,31,0
+166,Dec 2026,Medium,Every 2 weeks,Organic,Whole bean,3.6,0,10,0
+167,May 2025,Light,Monthly,Discount code,Whole bean,3.6,0,13,1
+168,Jan 2025,Light,Every 2 weeks,Organic,Whole bean,3.8,2,24,1
+169,Jul 2026,Light,Every 2 weeks,Discount code,Whole bean,4.3,1,26,0
+170,Nov 2026,Dark,Every 2 weeks,Gift,Ground,4.1,1,30,1
+171,Sep 2025,Medium,Every 2 weeks,Organic,Whole bean,3.9,1,16,0
+172,Aug 2025,Medium,Every 2 weeks,Organic,Ground,5.0,4,23,0
+173,Aug 2025,Medium,Monthly,Gift,Whole bean,2.9,3,21,1
+174,Nov 2025,Medium,Monthly,Discount code,Whole bean,4.4,1,35,1
+175,May 2025,Medium,Weekly,Discount code,Ground,3.0,1,22,1
+176,Apr 2026,Dark,Every 2 weeks,Organic,Ground,3.3,2,16,0
+177,Aug 2025,Medium,Monthly,Gift,Whole bean,5.0,4,21,0
+178,Nov 2025,Medium,Monthly,Organic,Whole bean,4.6,1,17,0
+179,Feb 2026,Medium,Weekly,Discount code,Whole bean,3.3,4,32,1
+180,May 2026,Light,Every 2 weeks,Organic,Whole bean,4.6,1,31,0
+181,Aug 2025,Medium,Every 2 weeks,Gift,Whole bean,4.0,2,15,0
+182,May 2026,Medium,Monthly,Discount code,Ground,4.2,3,20,0
+183,Jul 2026,Light,Monthly,Organic,Ground,3.4,2,24,0
+184,Apr 2026,Light,Monthly,Organic,Ground,3.2,2,11,0
+185,Dec 2025,Light,Every 2 weeks,Discount code,Ground,2.2,2,19,1
+186,Jan 2026,Dark,Every 2 weeks,Gift,Ground,3.5,3,26,0
+187,Sep 2025,Light,Every 2 weeks,Gift,Whole bean,5.0,0,10,0
+188,Feb 2025,Medium,Every 2 weeks,Gift,Whole bean,4.3,1,24,1
+189,Apr 2026,Dark,Weekly,Organic,Whole bean,3.6,1,22,0
+190,Sep 2025,Light,Monthly,Gift,Ground,5.0,2,10,0
+191,Oct 2025,Medium,Every 2 weeks,Gift,Ground,2.8,1,23,1
+192,Dec 2026,Medium,Every 2 weeks,Gift,Ground,5.0,1,10,1
+193,Nov 2025,Light,Monthly,Organic,Ground,4.8,0,16,0
+194,Sep 2026,Dark,Every 2 weeks,Discount code,Ground,4.4,0,10,0
+195,May 2026,Light,Monthly,Organic,Whole bean,3.8,3,26,0
+196,Jul 2025,Medium,Every 2 weeks,Gift,Ground,4.1,0,26,0
+197,Oct 2025,Dark,Monthly,Organic,Whole bean,4.5,1,11,0
+198,Jun 2025,Light,Monthly,Organic,Whole bean,3.9,3,17,1
+199,Feb 2025,Light,Every 2 weeks,Organic,Whole bean,4.3,1,15,1
+200,Jan 2026,Medium,Every 2 weeks,Gift,Whole bean,2.8,3,25,1
+201,Jul 2025,Medium,Every 2 weeks,Organic,Ground,3.7,0,33,1
+202,Dec 2025,Dark,Weekly,Organic,Ground,4.5,3,23,1
+203,Mar 2026,Medium,Every 2 weeks,Organic,Whole bean,4.1,0,15,0
+204,Jul 2026,Light,Monthly,Discount code,Whole bean,3.8,0,23,0
+205,May 2025,Medium,Weekly,Organic,Ground,3.9,1,33,1
+206,Nov 2025,Light,Monthly,Gift,Ground,4.8,0,26,1
+207,Mar 2026,Light,Weekly,Discount code,Ground,3.9,2,29,1
+208,Feb 2025,Light,Every 2 weeks,Organic,Whole bean,3.5,0,32,1
+209,Feb 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.7,3,19,1
+210,Nov 2025,Medium,Every 2 weeks,Organic,Whole bean,3.9,1,19,1
+211,Jul 2025,Dark,Weekly,Discount code,Ground,4.5,3,22,1
+212,Apr 2025,Medium,Weekly,Organic,Whole bean,3.0,3,36,1
+213,Apr 2026,Medium,Every 2 weeks,Gift,Ground,3.6,2,22,0
+214,Feb 2025,Medium,Monthly,Discount code,Ground,3.6,1,13,0
+215,Feb 2026,Light,Monthly,Gift,Ground,3.9,0,26,0
+216,Feb 2025,Light,Every 2 weeks,Organic,Whole bean,3.5,0,25,1
+217,Jun 2026,Light,Monthly,Gift,Ground,3.9,2,22,0
+218,Aug 2025,Light,Every 2 weeks,Organic,Ground,5.0,1,32,0
+219,Jun 2025,Medium,Every 2 weeks,Organic,Ground,3.4,2,18,1
+220,Nov 2025,Light,Every 2 weeks,Discount code,Whole bean,5.0,1,24,0
+221,Dec 2026,Dark,Weekly,Organic,Whole bean,3.8,0,20,1
+222,Dec 2026,Medium,Monthly,Gift,Ground,4.8,3,21,0
+223,Dec 2026,Light,Monthly,Gift,Whole bean,4.5,1,23,1
+224,Dec 2025,Light,Monthly,Organic,Ground,5.0,1,24,0
+225,Feb 2025,Medium,Monthly,Discount code,Ground,3.9,3,28,0
+226,Nov 2026,Medium,Monthly,Gift,Ground,4.1,2,22,0
+227,Nov 2025,Medium,Weekly,Discount code,Ground,4.1,0,23,1
+228,Aug 2026,Medium,Monthly,Gift,Whole bean,3.4,3,32,1
+229,Oct 2026,Light,Every 2 weeks,Gift,Whole bean,5.0,2,22,0
+230,Jan 2025,Light,Every 2 weeks,Organic,Ground,4.2,3,30,0
+231,Jul 2026,Light,Weekly,Discount code,Ground,3.6,3,10,1
+232,Jan 2025,Light,Every 2 weeks,Organic,Ground,4.7,2,20,0
+233,Dec 2026,Dark,Monthly,Gift,Whole bean,4.4,1,17,0
+234,Nov 2025,Dark,Every 2 weeks,Gift,Whole bean,3.5,0,20,0
+235,Sep 2026,Medium,Every 2 weeks,Organic,Ground,4.4,0,38,0
+236,Jan 2026,Medium,Monthly,Organic,Whole bean,4.8,1,18,0
+237,Sep 2025,Light,Every 2 weeks,Organic,Ground,4.4,2,28,0
+238,Apr 2026,Dark,Monthly,Organic,Ground,4.3,0,10,1
+239,Dec 2026,Light,Every 2 weeks,Gift,Ground,4.2,0,10,1
+240,Sep 2026,Light,Every 2 weeks,Gift,Whole bean,3.0,2,15,1
+241,May 2025,Dark,Every 2 weeks,Discount code,Ground,4.4,1,27,0
+242,Feb 2026,Medium,Monthly,Discount code,Ground,3.3,2,10,0
+243,Mar 2026,Dark,Every 2 weeks,Organic,Whole bean,3.4,2,14,0
+244,Jun 2025,Light,Every 2 weeks,Discount code,Whole bean,4.2,1,26,1
+245,Feb 2026,Medium,Weekly,Discount code,Ground,4.3,0,28,1
+246,Dec 2026,Dark,Monthly,Gift,Whole bean,4.7,1,23,1
+247,Oct 2025,Medium,Monthly,Organic,Whole bean,4.6,2,29,0
+248,Nov 2025,Dark,Every 2 weeks,Discount code,Whole bean,4.2,0,19,1
+249,Sep 2026,Medium,Weekly,Organic,Ground,3.2,1,33,0
+250,Oct 2025,Light,Every 2 weeks,Organic,Ground,4.7,1,16,0
+251,Jul 2025,Medium,Every 2 weeks,Discount code,Ground,4.3,1,31,1
+252,Aug 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.4,2,23,1
+253,Apr 2025,Medium,Every 2 weeks,Organic,Whole bean,4.4,2,21,0
+254,Nov 2026,Medium,Monthly,Gift,Whole bean,4.3,1,16,0
+255,Nov 2025,Medium,Monthly,Discount code,Ground,3.6,1,30,0
+256,Dec 2026,Light,Monthly,Discount code,Ground,4.0,0,23,0
+257,Nov 2025,Light,Every 2 weeks,Organic,Whole bean,4.9,0,21,0
+258,Mar 2025,Light,Monthly,Gift,Ground,5.0,1,11,0
+259,Nov 2026,Medium,Monthly,Discount code,Ground,5.0,0,22,0
+260,Dec 2026,Medium,Monthly,Discount code,Whole bean,4.8,3,20,1
+261,Aug 2025,Light,Monthly,Gift,Ground,2.8,1,30,1
+262,Sep 2025,Light,Monthly,Gift,Ground,4.3,1,20,1
+263,Sep 2026,Medium,Every 2 weeks,Discount code,Ground,3.8,3,32,0
+264,Oct 2026,Medium,Monthly,Organic,Whole bean,4.4,0,10,0
+265,Mar 2025,Medium,Every 2 weeks,Organic,Ground,4.1,2,29,0
+266,Oct 2026,Medium,Every 2 weeks,Discount code,Ground,5.0,1,19,1
+267,Jan 2026,Light,Weekly,Organic,Ground,3.7,1,14,1
+268,May 2025,Light,Every 2 weeks,Discount code,Whole bean,4.5,0,26,0
+269,Jul 2026,Medium,Every 2 weeks,Discount code,Whole bean,5.0,4,31,1
+270,Aug 2025,Dark,Monthly,Organic,Ground,3.9,2,29,0
+271,Apr 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.2,4,23,1
+272,Jul 2025,Light,Weekly,Discount code,Ground,3.5,1,10,1
+273,Aug 2025,Medium,Monthly,Discount code,Ground,4.4,0,31,1
+274,Dec 2026,Light,Monthly,Discount code,Ground,3.6,3,10,1
+275,Dec 2025,Medium,Weekly,Discount code,Whole bean,2.9,2,18,1
+276,Apr 2026,Dark,Every 2 weeks,Discount code,Whole bean,4.0,1,18,1
+277,Oct 2025,Light,Monthly,Gift,Whole bean,3.6,1,31,0
+278,Sep 2025,Dark,Every 2 weeks,Discount code,Whole bean,3.8,0,12,1
+279,Sep 2026,Light,Monthly,Gift,Whole bean,4.9,2,33,0
+280,Dec 2026,Light,Every 2 weeks,Discount code,Ground,4.4,2,17,0
+281,Jul 2025,Medium,Monthly,Organic,Whole bean,4.9,2,24,0
+282,Jan 2026,Medium,Every 2 weeks,Organic,Whole bean,4.1,1,30,1
+283,Feb 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.3,3,22,1
+284,Oct 2025,Dark,Weekly,Gift,Whole bean,4.4,4,10,1
+285,Jan 2026,Light,Every 2 weeks,Gift,Whole bean,3.3,1,11,0
+286,Mar 2025,Medium,Monthly,Discount code,Whole bean,3.7,0,23,0
+287,Jun 2026,Dark,Monthly,Gift,Ground,4.4,0,28,0
+288,Feb 2026,Medium,Every 2 weeks,Organic,Whole bean,2.8,3,12,1
+289,Aug 2026,Dark,Every 2 weeks,Discount code,Whole bean,3.5,2,13,0
+290,May 2025,Medium,Weekly,Discount code,Ground,3.8,0,22,0
+291,Nov 2026,Dark,Monthly,Gift,Whole bean,4.5,1,29,1
+292,Mar 2025,Light,Every 2 weeks,Discount code,Ground,3.3,0,12,0
+293,Oct 2025,Medium,Monthly,Organic,Whole bean,4.0,1,31,0
+294,Feb 2025,Medium,Every 2 weeks,Gift,Whole bean,3.4,1,24,1
+295,Apr 2025,Dark,Monthly,Discount code,Whole bean,4.1,0,16,0
+296,Jul 2025,Light,Every 2 weeks,Organic,Whole bean,3.2,1,25,0
+297,May 2026,Medium,Monthly,Gift,Ground,4.1,0,19,0
+298,Sep 2026,Light,Monthly,Organic,Ground,3.3,0,21,0
+299,Jun 2026,Light,Every 2 weeks,Gift,Ground,5.0,0,14,1
+300,Sep 2025,Light,Monthly,Gift,Whole bean,4.5,2,21,1
+301,Jul 2026,Medium,Every 2 weeks,Organic,Whole bean,4.7,0,23,0
+302,Dec 2026,Medium,Monthly,Organic,Ground,4.0,1,33,0
+303,Nov 2025,Medium,Monthly,Organic,Ground,3.8,0,27,1
+304,Feb 2025,Medium,Every 2 weeks,Gift,Ground,4.2,0,14,1
+305,Nov 2025,Dark,Monthly,Discount code,Whole bean,3.8,0,25,1
+306,Jan 2026,Medium,Every 2 weeks,Gift,Ground,3.9,2,13,0
+307,Jul 2026,Light,Monthly,Organic,Ground,4.8,4,31,0
+308,Jan 2025,Medium,Monthly,Discount code,Ground,4.5,2,23,0
+309,Jul 2025,Medium,Weekly,Gift,Ground,4.3,0,29,0
+310,Jun 2026,Medium,Monthly,Discount code,Whole bean,4.5,0,10,0
+311,Jan 2026,Medium,Monthly,Gift,Whole bean,4.4,2,24,0
+312,Oct 2026,Medium,Every 2 weeks,Discount code,Ground,4.0,2,25,0
+313,Dec 2025,Medium,Monthly,Organic,Whole bean,3.6,1,20,1
+314,Apr 2026,Light,Weekly,Discount code,Whole bean,3.7,3,22,1
+315,Jul 2025,Dark,Weekly,Discount code,Ground,5.0,2,25,0
+316,Nov 2025,Medium,Monthly,Gift,Ground,3.7,3,22,0
+317,Feb 2025,Dark,Every 2 weeks,Gift,Ground,3.8,3,31,1
+318,Apr 2026,Medium,Every 2 weeks,Organic,Whole bean,4.2,2,10,0
+319,Mar 2025,Light,Weekly,Discount code,Whole bean,3.4,0,16,1
+320,Dec 2026,Medium,Monthly,Gift,Ground,3.9,0,18,0
+321,Jun 2026,Light,Weekly,Discount code,Whole bean,4.6,3,37,1
+322,Apr 2026,Dark,Every 2 weeks,Gift,Ground,3.4,0,18,1
+323,Jun 2025,Dark,Every 2 weeks,Gift,Whole bean,5.0,1,29,0
+324,Jan 2025,Medium,Every 2 weeks,Discount code,Ground,5.0,2,28,1
+325,Sep 2026,Medium,Weekly,Discount code,Whole bean,4.2,3,18,1
+326,Jan 2026,Dark,Every 2 weeks,Discount code,Ground,4.1,0,25,0
+327,Mar 2026,Dark,Every 2 weeks,Organic,Ground,4.9,2,22,0
+328,Nov 2026,Medium,Monthly,Organic,Ground,3.7,0,29,0
+329,Sep 2025,Medium,Weekly,Organic,Ground,3.0,0,15,0
+330,Nov 2025,Light,Monthly,Gift,Whole bean,4.6,2,23,0
+331,Feb 2026,Dark,Monthly,Gift,Whole bean,4.0,3,23,0
+332,May 2025,Dark,Monthly,Organic,Ground,4.4,1,33,0
+333,Nov 2025,Light,Monthly,Gift,Whole bean,4.4,3,24,0
+334,Dec 2025,Light,Weekly,Organic,Whole bean,3.7,2,27,1
+335,Jun 2025,Dark,Monthly,Discount code,Ground,4.3,1,10,0
+336,Jan 2026,Light,Every 2 weeks,Organic,Whole bean,4.5,2,18,1
+337,Oct 2026,Medium,Monthly,Discount code,Whole bean,4.4,2,10,0
+338,Oct 2025,Dark,Every 2 weeks,Gift,Ground,4.3,0,29,0
+339,Mar 2026,Medium,Every 2 weeks,Gift,Ground,4.0,1,21,0
+340,Nov 2026,Dark,Monthly,Gift,Whole bean,2.5,2,17,0
+341,Aug 2026,Light,Monthly,Organic,Whole bean,4.2,1,15,0
+342,Nov 2026,Medium,Monthly,Organic,Ground,3.6,0,20,0
+343,Dec 2025,Medium,Every 2 weeks,Gift,Ground,4.4,1,29,0
+344,Oct 2025,Light,Monthly,Organic,Ground,3.1,0,29,0
+345,Nov 2026,Medium,Weekly,Discount code,Whole bean,4.4,3,17,1
+346,Oct 2026,Dark,Monthly,Gift,Ground,5.0,3,34,0
+347,Dec 2025,Light,Every 2 weeks,Gift,Whole bean,3.4,0,18,1
+348,Jul 2026,Dark,Monthly,Organic,Ground,3.1,2,29,1
+349,Aug 2026,Medium,Monthly,Gift,Ground,3.6,1,20,0
+350,Aug 2025,Medium,Weekly,Discount code,Whole bean,4.2,0,10,1
+351,Oct 2025,Medium,Monthly,Discount code,Whole bean,3.8,1,23,0
+352,Feb 2026,Light,Monthly,Organic,Whole bean,4.9,1,35,1
+353,Nov 2025,Medium,Monthly,Discount code,Ground,3.4,4,25,1
+354,May 2025,Dark,Monthly,Organic,Whole bean,4.1,0,28,0
+355,Dec 2026,Dark,Weekly,Organic,Ground,4.6,1,30,1
+356,Aug 2026,Light,Every 2 weeks,Discount code,Whole bean,4.4,0,29,0
+357,Oct 2026,Dark,Monthly,Discount code,Whole bean,4.9,1,11,0
+358,Jun 2025,Medium,Monthly,Discount code,Ground,3.8,1,31,0
+359,Mar 2026,Light,Weekly,Discount code,Ground,4.7,0,14,0
+360,Sep 2026,Dark,Every 2 weeks,Organic,Whole bean,4.1,0,21,1
+361,Mar 2026,Light,Every 2 weeks,Organic,Ground,3.0,1,12,1
+362,Dec 2025,Medium,Every 2 weeks,Organic,Whole bean,4.7,0,24,1
+363,Mar 2026,Medium,Every 2 weeks,Discount code,Ground,3.8,0,28,0
+364,Oct 2025,Medium,Every 2 weeks,Organic,Ground,3.7,0,19,0
+365,Apr 2025,Light,Monthly,Organic,Ground,4.1,2,28,0
+366,Apr 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.9,0,20,0
+367,Oct 2025,Medium,Every 2 weeks,Gift,Ground,4.6,4,17,1
+368,Jan 2026,Medium,Monthly,Gift,Whole bean,2.4,2,19,1
+369,Jul 2026,Medium,Monthly,Gift,Whole bean,4.4,0,17,0
+370,Sep 2025,Medium,Monthly,Discount code,Whole bean,4.3,4,22,0
+371,May 2026,Light,Monthly,Discount code,Ground,2.9,3,25,1
+372,Aug 2025,Light,Monthly,Gift,Ground,4.0,0,23,0
+373,Nov 2025,Dark,Every 2 weeks,Discount code,Whole bean,3.3,4,21,0
+374,Apr 2026,Medium,Monthly,Gift,Whole bean,4.0,0,10,0
+375,Jul 2025,Light,Monthly,Organic,Ground,4.4,2,25,1
+376,Apr 2026,Light,Weekly,Discount code,Whole bean,4.8,0,20,1
+377,Jun 2025,Medium,Every 2 weeks,Discount code,Ground,5.0,1,10,0
+378,Jul 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.9,1,25,1
+379,Jun 2025,Medium,Weekly,Discount code,Whole bean,3.4,1,16,1
+380,Dec 2025,Medium,Monthly,Organic,Ground,2.8,5,20,1
+381,Jan 2025,Light,Weekly,Organic,Whole bean,4.1,2,11,0
+382,Dec 2025,Light,Weekly,Organic,Ground,4.1,2,24,1
+383,Jan 2026,Light,Monthly,Gift,Whole bean,3.8,2,12,1
+384,Oct 2026,Light,Weekly,Organic,Whole bean,4.0,1,25,1
+385,Apr 2026,Medium,Weekly,Organic,Ground,3.8,2,15,1
+386,Oct 2025,Dark,Every 2 weeks,Gift,Ground,4.9,0,17,0
+387,Oct 2026,Dark,Every 2 weeks,Discount code,Whole bean,4.7,2,24,1
+388,Feb 2025,Medium,Weekly,Organic,Ground,3.3,0,13,0
+389,Apr 2025,Light,Every 2 weeks,Organic,Ground,4.3,4,32,0
+390,Oct 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.3,2,21,1
+391,Feb 2025,Dark,Monthly,Discount code,Ground,5.0,2,26,0
+392,Feb 2025,Light,Every 2 weeks,Organic,Ground,5.0,1,24,0
+393,May 2026,Medium,Monthly,Organic,Ground,5.0,2,14,0
+394,Sep 2025,Medium,Every 2 weeks,Gift,Whole bean,3.9,0,17,0
+395,Dec 2025,Medium,Monthly,Discount code,Ground,4.2,0,34,1
+396,Apr 2026,Light,Monthly,Organic,Ground,3.5,1,16,1
+397,Aug 2025,Medium,Every 2 weeks,Discount code,Whole bean,3.9,2,18,1
+398,Sep 2026,Medium,Every 2 weeks,Gift,Ground,4.4,3,28,1
+399,Apr 2025,Medium,Every 2 weeks,Organic,Ground,4.9,1,10,0
+400,Sep 2026,Light,Monthly,Organic,Whole bean,3.2,0,31,1
+401,Jul 2026,Medium,Weekly,Gift,Ground,3.3,0,21,0
+402,Sep 2025,Dark,Monthly,Gift,Whole bean,3.8,3,13,0
+403,Sep 2025,Light,Monthly,Organic,Whole bean,4.4,0,22,0
+404,Jun 2025,Medium,Weekly,Discount code,Whole bean,4.3,3,18,1
+405,Feb 2026,Medium,Every 2 weeks,Discount code,Whole bean,1.9,2,20,1
+406,Feb 2026,Medium,Monthly,Gift,Whole bean,4.1,2,31,1
+407,Nov 2026,Light,Every 2 weeks,Organic,Ground,4.0,2,17,0
+408,Jul 2025,Light,Every 2 weeks,Discount code,Whole bean,4.4,3,10,0
+409,Sep 2026,Light,Monthly,Discount code,Whole bean,4.4,2,27,0
+410,Nov 2025,Medium,Monthly,Discount code,Ground,3.1,4,15,1
+411,Jul 2025,Light,Monthly,Gift,Whole bean,4.6,0,25,0
+412,Dec 2026,Dark,Every 2 weeks,Organic,Whole bean,3.7,0,30,0
+413,Jul 2025,Dark,Monthly,Organic,Ground,3.8,2,22,1
+414,May 2025,Dark,Monthly,Gift,Ground,4.1,1,27,1
+415,May 2025,Dark,Every 2 weeks,Discount code,Ground,4.1,2,23,1
+416,Jul 2026,Dark,Every 2 weeks,Discount code,Whole bean,2.6,2,28,1
+417,Oct 2025,Light,Every 2 weeks,Gift,Whole bean,4.1,0,10,0
+418,Mar 2025,Medium,Monthly,Organic,Ground,4.4,3,22,1
+419,Nov 2025,Dark,Monthly,Organic,Whole bean,3.7,1,25,0
+420,Jun 2025,Light,Every 2 weeks,Organic,Ground,3.6,0,30,0
+421,Jun 2025,Medium,Every 2 weeks,Organic,Whole bean,4.1,0,18,0
+422,Dec 2025,Light,Monthly,Organic,Whole bean,4.4,2,33,1
+423,Jun 2026,Medium,Monthly,Discount code,Ground,3.5,0,23,0
+424,May 2025,Medium,Every 2 weeks,Discount code,Whole bean,3.1,1,19,1
+425,Dec 2026,Medium,Every 2 weeks,Organic,Whole bean,4.6,2,24,0
+426,Nov 2025,Medium,Weekly,Gift,Whole bean,2.9,3,26,1
+427,Aug 2025,Light,Every 2 weeks,Discount code,Whole bean,5.0,0,20,0
+428,May 2026,Medium,Weekly,Gift,Ground,3.3,1,32,1
+429,Oct 2026,Medium,Monthly,Gift,Whole bean,4.2,0,15,0
+430,Jan 2026,Light,Every 2 weeks,Gift,Ground,4.5,1,25,1
+431,Oct 2025,Dark,Weekly,Discount code,Whole bean,4.0,2,22,1
+432,Jul 2025,Medium,Monthly,Gift,Ground,4.8,1,21,0
+433,May 2026,Dark,Every 2 weeks,Discount code,Ground,4.1,1,19,1
+434,Mar 2025,Medium,Every 2 weeks,Discount code,Ground,4.3,0,15,1
+435,Dec 2025,Medium,Weekly,Organic,Whole bean,3.0,2,11,1
+436,Jul 2025,Medium,Monthly,Organic,Ground,4.0,2,17,0
+437,Mar 2026,Dark,Monthly,Organic,Whole bean,4.8,3,32,1
+438,Apr 2026,Medium,Every 2 weeks,Discount code,Ground,4.6,2,10,1
+439,Jul 2026,Medium,Monthly,Organic,Whole bean,3.6,1,16,0
+440,Sep 2026,Medium,Every 2 weeks,Gift,Whole bean,3.9,1,23,0
+441,Aug 2026,Medium,Weekly,Organic,Whole bean,3.8,1,17,1
+442,Sep 2025,Medium,Every 2 weeks,Organic,Ground,4.4,1,20,0
+443,Sep 2025,Dark,Monthly,Organic,Whole bean,3.7,2,10,0
+444,Apr 2025,Light,Every 2 weeks,Discount code,Ground,4.9,2,31,0
+445,May 2025,Medium,Weekly,Gift,Ground,4.6,2,23,1
+446,Aug 2025,Dark,Monthly,Organic,Ground,4.7,0,33,0
+447,Oct 2025,Light,Weekly,Discount code,Whole bean,3.9,3,27,1
+448,May 2026,Light,Monthly,Gift,Ground,3.8,0,10,1
+449,Feb 2025,Medium,Monthly,Organic,Ground,4.2,2,20,1
+450,Mar 2026,Medium,Monthly,Discount code,Whole bean,4.2,2,19,0
+451,Feb 2026,Dark,Monthly,Organic,Whole bean,3.6,2,26,1
+452,Jul 2025,Medium,Every 2 weeks,Discount code,Ground,3.4,0,32,1
+453,Aug 2025,Light,Weekly,Organic,Ground,4.6,3,26,0
+454,Aug 2025,Medium,Monthly,Discount code,Ground,4.4,2,24,1
+455,May 2026,Dark,Monthly,Gift,Whole bean,4.3,0,22,0
+456,Feb 2026,Medium,Every 2 weeks,Organic,Whole bean,3.5,1,28,1
+457,Sep 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,1,23,0
+458,Apr 2026,Light,Every 2 weeks,Discount code,Ground,3.4,2,14,0
+459,Sep 2026,Light,Every 2 weeks,Organic,Whole bean,3.0,3,15,1
+460,Nov 2025,Light,Monthly,Gift,Ground,3.9,1,46,1
+461,Aug 2026,Medium,Weekly,Discount code,Whole bean,4.0,0,16,0
+462,Mar 2026,Dark,Every 2 weeks,Organic,Whole bean,4.6,0,17,0
+463,Dec 2025,Light,Monthly,Discount code,Ground,3.5,0,21,1
+464,Feb 2025,Dark,Monthly,Organic,Whole bean,3.9,1,20,0
+465,Oct 2026,Dark,Monthly,Gift,Ground,3.9,0,17,1
+466,Sep 2026,Medium,Every 2 weeks,Organic,Ground,4.8,3,22,0
+467,Feb 2025,Dark,Monthly,Organic,Ground,4.3,0,25,1
+468,Dec 2025,Medium,Monthly,Gift,Ground,3.9,1,10,0
+469,Feb 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.1,0,25,0
+470,Jun 2025,Dark,Every 2 weeks,Organic,Ground,4.5,5,18,1
+471,Jun 2025,Light,Monthly,Organic,Whole bean,3.7,1,13,0
+472,Mar 2025,Dark,Every 2 weeks,Organic,Whole bean,4.6,1,15,0
+473,Apr 2026,Dark,Monthly,Discount code,Ground,4.7,0,10,0
+474,Sep 2025,Light,Monthly,Discount code,Ground,3.1,0,10,1
+475,Dec 2026,Medium,Every 2 weeks,Organic,Ground,4.1,2,23,0
+476,Dec 2025,Light,Monthly,Organic,Ground,3.6,2,24,1
+477,Apr 2026,Medium,Every 2 weeks,Gift,Ground,3.5,1,20,1
+478,Oct 2026,Medium,Monthly,Gift,Ground,3.5,2,26,0
+479,May 2026,Light,Every 2 weeks,Gift,Whole bean,3.7,1,24,0
+480,Apr 2026,Medium,Every 2 weeks,Gift,Whole bean,3.5,0,26,1
+481,Nov 2026,Medium,Monthly,Discount code,Ground,3.5,3,28,1
+482,May 2026,Dark,Monthly,Discount code,Whole bean,5.0,2,31,1
+483,Dec 2025,Medium,Monthly,Gift,Whole bean,4.6,1,22,0
+484,Nov 2026,Medium,Monthly,Organic,Whole bean,4.9,3,33,1
+485,Jun 2026,Medium,Monthly,Organic,Ground,3.3,3,26,0
+486,Jul 2026,Light,Monthly,Discount code,Ground,4.3,2,24,0
+487,Nov 2026,Medium,Every 2 weeks,Discount code,Ground,3.3,0,15,0
+488,Feb 2026,Medium,Every 2 weeks,Discount code,Ground,4.7,2,27,0
+489,Jan 2026,Medium,Monthly,Discount code,Whole bean,4.7,2,33,0
+490,May 2025,Dark,Every 2 weeks,Gift,Whole bean,3.4,1,36,0
+491,Mar 2025,Medium,Monthly,Organic,Ground,4.1,1,10,1
+492,Nov 2026,Medium,Monthly,Organic,Ground,4.1,0,10,0
+493,Feb 2026,Light,Every 2 weeks,Discount code,Whole bean,3.8,1,27,0
+494,Nov 2026,Medium,Weekly,Organic,Ground,2.7,0,21,1
+495,May 2025,Light,Monthly,Discount code,Ground,2.8,0,25,1
+496,Aug 2025,Medium,Monthly,Discount code,Ground,3.3,2,34,0
+497,Jul 2026,Medium,Monthly,Organic,Ground,3.9,0,31,0
+498,Sep 2025,Light,Every 2 weeks,Organic,Ground,4.1,1,10,0
+499,Jun 2026,Medium,Every 2 weeks,Organic,Whole bean,1.8,0,10,1
+500,Mar 2026,Medium,Every 2 weeks,Organic,Ground,4.0,0,24,1
+501,Dec 2025,Light,Monthly,Gift,Whole bean,4.7,1,25,0
+502,Jun 2025,Light,Monthly,Discount code,Whole bean,4.0,1,23,0
+503,Jul 2025,Light,Weekly,Gift,Whole bean,4.3,0,27,0
+504,Jun 2025,Medium,Weekly,Organic,Ground,3.4,0,17,0
+505,Feb 2026,Medium,Weekly,Gift,Whole bean,4.3,1,17,1
+506,Aug 2025,Medium,Every 2 weeks,Organic,Ground,5.0,3,33,0
+507,Mar 2025,Light,Monthly,Gift,Ground,4.7,2,11,0
+508,Nov 2026,Medium,Every 2 weeks,Gift,Whole bean,4.4,0,24,0
+509,Jun 2025,Dark,Monthly,Organic,Ground,3.3,0,24,0
+510,Feb 2025,Dark,Every 2 weeks,Discount code,Whole bean,5.0,2,26,0
+511,Jan 2025,Dark,Every 2 weeks,Organic,Whole bean,5.0,3,23,0
+512,Jul 2025,Dark,Monthly,Gift,Ground,5.0,2,16,0
+513,Apr 2025,Medium,Every 2 weeks,Gift,Ground,5.0,1,12,0
+514,Apr 2026,Medium,Monthly,Gift,Ground,3.8,0,28,0
+515,Feb 2025,Medium,Every 2 weeks,Discount code,Ground,3.4,2,21,1
+516,Aug 2025,Light,Every 2 weeks,Gift,Ground,4.1,2,26,1
+517,Mar 2025,Dark,Monthly,Discount code,Ground,3.8,2,33,1
+518,Apr 2026,Medium,Monthly,Organic,Ground,3.6,1,23,1
+519,Dec 2025,Dark,Every 2 weeks,Organic,Whole bean,4.3,1,28,0
+520,Jul 2025,Medium,Monthly,Organic,Ground,4.2,0,18,0
+521,Jan 2025,Medium,Every 2 weeks,Organic,Ground,5.0,0,12,0
+522,Jun 2025,Dark,Every 2 weeks,Gift,Whole bean,4.8,0,20,0
+523,Jun 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.3,1,22,0
+524,Nov 2025,Light,Monthly,Discount code,Whole bean,3.8,1,25,0
+525,Jun 2026,Medium,Weekly,Gift,Whole bean,3.3,0,17,1
+526,May 2026,Dark,Monthly,Gift,Whole bean,3.4,0,22,0
+527,Jun 2026,Light,Monthly,Organic,Ground,2.7,1,29,0
+528,Jul 2025,Dark,Monthly,Organic,Ground,3.9,2,17,1
+529,Jun 2026,Dark,Every 2 weeks,Gift,Ground,4.5,3,23,0
+530,Jul 2026,Light,Every 2 weeks,Gift,Ground,3.5,3,24,1
+531,Jan 2026,Medium,Every 2 weeks,Discount code,Ground,3.8,2,25,0
+532,Jun 2026,Medium,Monthly,Discount code,Whole bean,3.4,3,21,1
+533,Apr 2026,Light,Monthly,Discount code,Whole bean,4.0,2,20,0
+534,Apr 2026,Light,Monthly,Organic,Whole bean,3.5,3,28,0
+535,Mar 2025,Light,Every 2 weeks,Gift,Ground,3.8,1,31,0
+536,Jul 2026,Dark,Every 2 weeks,Organic,Ground,4.4,1,23,0
+537,Jan 2025,Medium,Monthly,Organic,Whole bean,3.7,1,25,1
+538,May 2025,Dark,Weekly,Gift,Ground,5.0,1,25,0
+539,Mar 2026,Dark,Weekly,Discount code,Whole bean,4.0,0,10,0
+540,Oct 2025,Dark,Monthly,Discount code,Ground,4.6,2,24,0
+541,Dec 2026,Medium,Monthly,Gift,Ground,5.0,0,21,0
+542,Jan 2026,Medium,Every 2 weeks,Discount code,Whole bean,5.0,3,28,1
+543,Apr 2025,Medium,Monthly,Organic,Whole bean,4.2,1,23,0
+544,Nov 2025,Medium,Monthly,Gift,Whole bean,4.7,1,18,0
+545,Apr 2026,Medium,Monthly,Organic,Whole bean,4.4,2,14,0
+546,Jul 2026,Medium,Monthly,Organic,Whole bean,4.2,0,25,0
+547,Aug 2026,Medium,Every 2 weeks,Organic,Ground,4.5,4,26,0
+548,Feb 2026,Medium,Monthly,Organic,Whole bean,3.7,3,10,0
+549,Sep 2025,Light,Every 2 weeks,Discount code,Whole bean,3.5,1,24,1
+550,Jun 2026,Light,Every 2 weeks,Gift,Whole bean,3.2,1,26,0
+551,Jul 2025,Light,Every 2 weeks,Discount code,Ground,3.5,0,25,1
+552,Dec 2026,Medium,Every 2 weeks,Discount code,Ground,3.6,2,22,1
+553,Jul 2026,Medium,Monthly,Organic,Ground,3.7,2,21,0
+554,Mar 2025,Dark,Every 2 weeks,Gift,Whole bean,4.0,0,23,1
+555,Jun 2025,Medium,Monthly,Organic,Ground,4.1,1,15,0
+556,Feb 2025,Light,Weekly,Gift,Ground,4.1,0,38,0
+557,Feb 2026,Medium,Monthly,Organic,Whole bean,3.5,1,31,0
+558,Jun 2026,Light,Monthly,Organic,Whole bean,3.8,1,29,0
+559,Jan 2025,Medium,Every 2 weeks,Organic,Whole bean,4.1,1,19,0
+560,Nov 2025,Dark,Weekly,Gift,Ground,4.9,1,46,0
+561,Jun 2025,Light,Every 2 weeks,Gift,Whole bean,3.8,4,22,1
+562,Jan 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,1,12,0
+563,Oct 2025,Light,Every 2 weeks,Organic,Ground,3.9,0,11,1
+564,Dec 2026,Medium,Every 2 weeks,Discount code,Ground,4.0,2,12,0
+565,Oct 2026,Dark,Every 2 weeks,Gift,Whole bean,2.8,1,16,0
+566,Aug 2026,Light,Every 2 weeks,Discount code,Whole bean,4.4,1,31,0
+567,Apr 2026,Medium,Monthly,Discount code,Ground,4.3,0,17,0
+568,Mar 2025,Dark,Monthly,Discount code,Whole bean,3.9,0,18,0
+569,Jan 2026,Medium,Monthly,Discount code,Whole bean,4.1,2,27,1
+570,May 2026,Medium,Weekly,Organic,Ground,3.1,1,15,1
+571,Sep 2025,Dark,Every 2 weeks,Organic,Whole bean,4.4,1,20,1
+572,Sep 2025,Medium,Monthly,Organic,Whole bean,3.8,0,10,0
+573,May 2026,Medium,Every 2 weeks,Organic,Whole bean,4.2,3,21,1
+574,Dec 2026,Medium,Monthly,Discount code,Ground,4.3,0,32,0
+575,Oct 2026,Light,Monthly,Discount code,Whole bean,3.9,2,25,0
+576,Dec 2025,Dark,Monthly,Organic,Ground,3.8,1,28,1
+577,Apr 2026,Medium,Every 2 weeks,Gift,Ground,2.8,1,18,0
+578,Sep 2026,Medium,Weekly,Organic,Whole bean,3.6,2,10,1
+579,Jul 2026,Dark,Every 2 weeks,Organic,Ground,4.0,3,30,0
+580,Sep 2025,Light,Monthly,Organic,Whole bean,4.8,1,10,1
+581,Mar 2026,Medium,Monthly,Organic,Ground,4.3,0,27,1
+582,Dec 2025,Medium,Every 2 weeks,Gift,Ground,3.3,4,24,1
+583,Jan 2026,Dark,Every 2 weeks,Organic,Ground,3.7,1,15,0
+584,Nov 2026,Medium,Weekly,Organic,Ground,3.3,0,34,1
+585,May 2026,Medium,Every 2 weeks,Gift,Ground,3.4,0,16,0
+586,Dec 2025,Dark,Weekly,Gift,Whole bean,3.5,2,22,1
+587,Apr 2025,Light,Every 2 weeks,Discount code,Whole bean,4.0,2,21,1
+588,Nov 2025,Dark,Monthly,Discount code,Whole bean,5.0,3,22,1
+589,Mar 2026,Light,Every 2 weeks,Organic,Whole bean,3.8,1,17,1
+590,Mar 2025,Light,Every 2 weeks,Gift,Whole bean,4.0,2,22,1
+591,Jun 2025,Dark,Every 2 weeks,Discount code,Ground,3.7,1,18,0
+592,May 2026,Light,Monthly,Organic,Ground,3.6,1,20,1
+593,Mar 2026,Medium,Monthly,Gift,Whole bean,2.8,4,37,1
+594,Apr 2025,Medium,Monthly,Organic,Ground,4.2,0,25,0
+595,May 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.3,1,16,1
+596,Nov 2026,Medium,Every 2 weeks,Gift,Whole bean,4.4,3,24,0
+597,Nov 2026,Light,Monthly,Gift,Whole bean,4.2,2,31,0
+598,Aug 2025,Light,Every 2 weeks,Organic,Whole bean,4.4,0,18,0
+599,Aug 2026,Dark,Monthly,Discount code,Ground,3.6,1,25,1
+600,Dec 2025,Dark,Monthly,Gift,Ground,4.6,2,17,1
+601,Jan 2026,Light,Every 2 weeks,Organic,Whole bean,2.9,0,24,0
+602,Aug 2025,Dark,Monthly,Discount code,Whole bean,2.5,2,17,1
+603,Mar 2026,Light,Monthly,Gift,Ground,4.7,1,29,0
+604,Apr 2025,Dark,Every 2 weeks,Discount code,Ground,3.7,2,15,0
+605,Aug 2025,Medium,Monthly,Gift,Ground,4.2,0,36,1
+606,Aug 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.2,1,14,1
+607,Feb 2025,Medium,Monthly,Organic,Ground,4.2,3,31,0
+608,Nov 2026,Medium,Every 2 weeks,Gift,Whole bean,4.1,1,34,0
+609,May 2025,Dark,Every 2 weeks,Gift,Ground,3.5,0,21,1
+610,Jul 2026,Medium,Monthly,Discount code,Ground,3.7,0,21,1
+611,Dec 2026,Medium,Monthly,Organic,Whole bean,3.2,2,18,0
+612,May 2026,Medium,Monthly,Gift,Whole bean,3.7,2,36,1
+613,Nov 2026,Dark,Monthly,Organic,Ground,4.4,2,10,0
+614,Jun 2026,Medium,Monthly,Organic,Whole bean,3.1,2,16,1
+615,Jan 2026,Light,Every 2 weeks,Organic,Whole bean,4.3,1,20,0
+616,Mar 2025,Light,Every 2 weeks,Gift,Ground,3.9,0,32,1
+617,Oct 2025,Light,Monthly,Organic,Whole bean,3.9,2,27,0
+618,May 2025,Dark,Every 2 weeks,Discount code,Ground,5.0,2,20,1
+619,Jan 2025,Medium,Weekly,Organic,Whole bean,3.6,2,28,1
+620,Jul 2026,Medium,Monthly,Organic,Whole bean,4.5,1,26,0
+621,Aug 2025,Medium,Every 2 weeks,Organic,Whole bean,3.9,2,38,1
+622,Aug 2026,Light,Every 2 weeks,Organic,Whole bean,4.5,2,20,1
+623,Dec 2026,Dark,Every 2 weeks,Organic,Ground,3.5,1,30,0
+624,Oct 2026,Light,Monthly,Discount code,Ground,3.8,2,25,0
+625,Oct 2026,Dark,Monthly,Discount code,Ground,3.9,3,43,0
+626,Jan 2025,Light,Every 2 weeks,Organic,Whole bean,3.0,4,18,0
+627,Aug 2026,Medium,Weekly,Discount code,Whole bean,4.3,1,26,0
+628,Aug 2025,Medium,Weekly,Organic,Ground,5.0,2,28,0
+629,Feb 2025,Medium,Monthly,Discount code,Ground,3.1,0,29,1
+630,Jul 2025,Light,Monthly,Discount code,Ground,4.3,2,25,1
+631,Aug 2025,Light,Every 2 weeks,Organic,Ground,4.1,3,28,0
+632,Apr 2025,Dark,Every 2 weeks,Discount code,Whole bean,4.6,2,28,0
+633,Aug 2025,Dark,Every 2 weeks,Gift,Ground,3.8,1,16,1
+634,Jan 2025,Medium,Every 2 weeks,Gift,Whole bean,4.9,1,29,0
+635,Dec 2025,Light,Monthly,Discount code,Whole bean,3.7,0,31,0
+636,Oct 2026,Light,Weekly,Organic,Whole bean,4.2,0,35,0
+637,May 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.1,1,25,1
+638,Jun 2025,Light,Monthly,Discount code,Whole bean,3.4,2,32,0
+639,Sep 2025,Dark,Monthly,Gift,Ground,4.8,3,12,0
+640,Dec 2026,Light,Monthly,Discount code,Ground,4.1,1,36,1
+641,Jul 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,0,25,0
+642,Mar 2026,Light,Monthly,Gift,Whole bean,4.0,0,16,1
+643,Jun 2026,Light,Every 2 weeks,Organic,Ground,3.9,1,16,0
+644,Aug 2026,Dark,Weekly,Gift,Whole bean,4.8,1,27,0
+645,Jul 2026,Medium,Every 2 weeks,Gift,Ground,4.6,2,21,0
+646,Aug 2026,Dark,Every 2 weeks,Gift,Whole bean,3.5,0,18,0
+647,Mar 2025,Medium,Weekly,Organic,Ground,3.4,2,19,1
+648,Mar 2025,Light,Monthly,Discount code,Whole bean,5.0,3,29,0
+649,Apr 2026,Light,Weekly,Organic,Ground,4.9,2,22,0
+650,Aug 2026,Dark,Every 2 weeks,Discount code,Whole bean,3.5,0,31,1
+651,Sep 2026,Dark,Monthly,Organic,Whole bean,3.7,1,10,0
+652,Oct 2026,Dark,Monthly,Discount code,Whole bean,4.6,0,12,0
+653,Sep 2025,Dark,Monthly,Discount code,Whole bean,3.4,1,10,0
+654,Apr 2025,Light,Every 2 weeks,Organic,Ground,4.4,1,27,0
+655,Oct 2026,Medium,Monthly,Organic,Ground,3.7,0,25,1
+656,Jul 2025,Dark,Monthly,Discount code,Whole bean,4.9,4,25,0
+657,Mar 2026,Medium,Every 2 weeks,Organic,Ground,3.4,0,23,0
+658,May 2026,Medium,Monthly,Organic,Whole bean,5.0,0,32,0
+659,Sep 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.8,2,22,0
+660,Oct 2025,Light,Every 2 weeks,Discount code,Ground,4.1,1,22,1
+661,May 2026,Dark,Every 2 weeks,Discount code,Ground,4.3,2,13,0
+662,Aug 2026,Light,Monthly,Discount code,Whole bean,4.3,1,17,0
+663,Oct 2025,Light,Every 2 weeks,Discount code,Whole bean,4.0,2,14,0
+664,Apr 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.0,2,20,1
+665,Feb 2026,Medium,Monthly,Organic,Whole bean,4.0,0,18,0
+666,Oct 2026,Light,Monthly,Gift,Whole bean,4.8,0,23,0
+667,Sep 2025,Light,Every 2 weeks,Gift,Whole bean,5.0,0,21,0
+668,Nov 2026,Light,Weekly,Discount code,Whole bean,4.4,0,23,1
+669,Feb 2026,Medium,Every 2 weeks,Gift,Whole bean,4.0,0,10,0
+670,Nov 2025,Dark,Every 2 weeks,Organic,Whole bean,2.6,1,18,1
+671,Jan 2026,Medium,Weekly,Discount code,Whole bean,5.0,3,10,1
+672,Feb 2025,Light,Every 2 weeks,Gift,Whole bean,5.0,0,15,0
+673,Oct 2025,Medium,Monthly,Discount code,Ground,4.9,1,24,0
+674,Jun 2026,Light,Weekly,Discount code,Ground,5.0,2,19,0
+675,Jun 2025,Dark,Every 2 weeks,Gift,Ground,4.8,2,31,0
+676,Sep 2025,Medium,Weekly,Organic,Whole bean,4.6,2,28,1
+677,Feb 2026,Dark,Every 2 weeks,Gift,Whole bean,3.8,0,20,0
+678,Apr 2026,Medium,Monthly,Discount code,Whole bean,3.6,3,37,1
+679,Jun 2025,Dark,Monthly,Gift,Ground,3.5,1,20,0
+680,Mar 2025,Medium,Monthly,Discount code,Ground,3.8,1,19,0
+681,Dec 2026,Dark,Monthly,Discount code,Ground,4.0,1,24,1
+682,May 2026,Medium,Monthly,Gift,Ground,3.5,1,17,0
+683,May 2026,Dark,Monthly,Organic,Ground,4.2,1,34,1
+684,Jan 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.4,2,15,1
+685,Sep 2025,Dark,Monthly,Organic,Whole bean,2.6,3,12,1
+686,Jun 2026,Medium,Monthly,Discount code,Whole bean,3.9,2,34,0
+687,May 2025,Dark,Every 2 weeks,Gift,Whole bean,3.9,1,30,1
+688,Sep 2026,Medium,Weekly,Organic,Ground,4.0,1,10,0
+689,Dec 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.4,1,10,0
+690,Sep 2026,Light,Monthly,Gift,Ground,3.9,2,35,0
+691,Jul 2026,Medium,Weekly,Organic,Ground,4.5,0,31,0
+692,Aug 2025,Dark,Every 2 weeks,Organic,Ground,3.9,1,34,1
+693,Nov 2025,Medium,Weekly,Organic,Whole bean,4.4,3,33,1
+694,Oct 2025,Medium,Monthly,Organic,Ground,3.7,0,10,0
+695,Mar 2026,Light,Monthly,Discount code,Whole bean,2.8,1,22,0
+696,Dec 2025,Light,Monthly,Organic,Whole bean,4.9,0,20,0
+697,Oct 2025,Dark,Every 2 weeks,Organic,Ground,4.6,1,26,0
+698,Dec 2026,Dark,Every 2 weeks,Discount code,Ground,4.9,1,41,0
+699,Jul 2026,Light,Every 2 weeks,Discount code,Whole bean,4.4,0,10,1
+700,Oct 2026,Medium,Monthly,Gift,Ground,2.5,0,17,0
+701,Oct 2025,Medium,Every 2 weeks,Discount code,Ground,4.2,1,28,1
+702,Nov 2025,Medium,Monthly,Organic,Whole bean,3.1,0,34,1
+703,Jun 2026,Medium,Monthly,Organic,Whole bean,4.7,2,19,0
+704,Nov 2026,Medium,Monthly,Organic,Whole bean,4.5,2,23,0
+705,Sep 2026,Light,Every 2 weeks,Discount code,Ground,4.3,3,26,0
+706,Jan 2026,Medium,Every 2 weeks,Discount code,Ground,4.1,1,17,0
+707,Jun 2025,Dark,Every 2 weeks,Gift,Ground,4.6,0,25,0
+708,Mar 2026,Dark,Every 2 weeks,Discount code,Ground,4.6,1,23,0
+709,Oct 2026,Dark,Weekly,Gift,Whole bean,3.8,1,19,0
+710,Aug 2026,Light,Monthly,Gift,Ground,5.0,1,26,0
+711,Jun 2025,Light,Weekly,Organic,Whole bean,3.8,1,36,0
+712,Sep 2026,Light,Weekly,Organic,Whole bean,3.2,0,51,1
+713,Nov 2025,Dark,Monthly,Discount code,Ground,3.0,0,22,0
+714,Sep 2025,Dark,Monthly,Gift,Ground,5.0,0,10,0
+715,May 2026,Medium,Monthly,Organic,Whole bean,3.3,2,21,1
+716,Sep 2026,Medium,Weekly,Discount code,Ground,5.0,1,12,0
+717,Feb 2026,Medium,Monthly,Organic,Ground,3.0,0,34,0
+718,Jun 2025,Medium,Every 2 weeks,Organic,Whole bean,4.2,2,20,0
+719,Feb 2026,Medium,Monthly,Gift,Whole bean,4.2,0,27,0
+720,Aug 2026,Light,Every 2 weeks,Gift,Whole bean,3.4,2,28,1
+721,Feb 2026,Light,Every 2 weeks,Gift,Whole bean,4.7,0,22,0
+722,May 2025,Light,Every 2 weeks,Organic,Ground,2.4,2,20,1
+723,Sep 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.1,2,11,1
+724,May 2026,Light,Monthly,Organic,Whole bean,4.2,0,36,0
+725,May 2026,Medium,Monthly,Organic,Ground,4.7,2,39,0
+726,Jun 2025,Dark,Every 2 weeks,Organic,Whole bean,3.7,3,10,1
+727,Aug 2026,Medium,Every 2 weeks,Discount code,Ground,4.4,0,20,1
+728,Oct 2025,Dark,Monthly,Gift,Ground,4.0,1,23,1
+729,Dec 2026,Medium,Monthly,Organic,Whole bean,4.0,0,23,0
+730,Apr 2026,Light,Weekly,Discount code,Whole bean,3.8,0,13,0
+731,Mar 2025,Light,Weekly,Organic,Ground,4.0,2,21,0
+732,Feb 2026,Light,Weekly,Discount code,Whole bean,3.1,1,25,0
+733,Apr 2025,Medium,Weekly,Organic,Ground,4.9,0,14,0
+734,Mar 2026,Light,Every 2 weeks,Organic,Whole bean,4.9,0,23,1
+735,Aug 2025,Dark,Every 2 weeks,Discount code,Ground,5.0,2,16,1
+736,Apr 2026,Light,Every 2 weeks,Gift,Ground,4.4,0,29,0
+737,May 2026,Medium,Monthly,Gift,Whole bean,3.6,1,15,0
+738,Nov 2026,Dark,Every 2 weeks,Gift,Ground,4.2,4,11,1
+739,Nov 2025,Medium,Monthly,Organic,Whole bean,4.8,2,10,1
+740,Nov 2026,Dark,Weekly,Organic,Ground,4.6,0,21,0
+741,Dec 2026,Light,Every 2 weeks,Discount code,Ground,3.9,0,22,0
+742,Apr 2025,Light,Weekly,Discount code,Whole bean,4.1,2,21,1
+743,Jul 2026,Medium,Every 2 weeks,Organic,Ground,4.9,0,34,0
+744,Dec 2026,Dark,Weekly,Discount code,Whole bean,4.7,3,19,1
+745,May 2025,Dark,Monthly,Organic,Whole bean,4.3,1,20,1
+746,Apr 2025,Light,Monthly,Discount code,Ground,4.3,2,30,0
+747,Sep 2025,Dark,Weekly,Gift,Whole bean,4.3,0,36,0
+748,Jan 2026,Medium,Monthly,Organic,Whole bean,3.0,2,10,0
+749,Jul 2026,Medium,Every 2 weeks,Organic,Whole bean,3.1,0,10,0
+750,Jan 2026,Dark,Monthly,Organic,Whole bean,3.4,3,15,1
+751,Jun 2026,Dark,Every 2 weeks,Gift,Ground,3.3,0,21,0
+752,Aug 2025,Dark,Monthly,Gift,Ground,3.4,3,22,1
+753,Nov 2025,Medium,Every 2 weeks,Organic,Ground,3.4,2,25,1
+754,Aug 2026,Medium,Monthly,Organic,Whole bean,3.8,1,34,1
+755,Aug 2025,Medium,Every 2 weeks,Gift,Whole bean,4.7,3,33,0
+756,Dec 2025,Light,Every 2 weeks,Discount code,Ground,4.0,0,27,0
+757,Aug 2026,Medium,Weekly,Discount code,Ground,4.2,0,23,0
+758,May 2025,Medium,Monthly,Discount code,Whole bean,4.8,1,18,0
+759,Jan 2025,Light,Every 2 weeks,Organic,Whole bean,3.3,1,32,0
+760,Feb 2025,Dark,Every 2 weeks,Discount code,Whole bean,3.3,2,18,0
+761,May 2026,Dark,Every 2 weeks,Organic,Whole bean,4.4,1,22,1
+762,Oct 2026,Medium,Every 2 weeks,Organic,Ground,4.3,0,10,0
+763,Feb 2025,Medium,Monthly,Organic,Ground,3.9,1,10,0
+764,Jun 2026,Light,Weekly,Gift,Whole bean,5.0,1,32,0
+765,Jun 2026,Medium,Every 2 weeks,Organic,Whole bean,5.0,0,11,0
+766,Jan 2025,Dark,Monthly,Organic,Whole bean,3.2,2,19,1
+767,Mar 2025,Light,Monthly,Gift,Whole bean,4.0,3,19,1
+768,Aug 2025,Light,Monthly,Gift,Ground,3.2,0,19,1
+769,Sep 2026,Dark,Every 2 weeks,Gift,Ground,3.0,2,24,1
+770,May 2025,Light,Every 2 weeks,Discount code,Whole bean,3.3,0,26,0
+771,Aug 2025,Light,Monthly,Gift,Whole bean,5.0,2,15,0
+772,Oct 2026,Light,Every 2 weeks,Organic,Ground,4.2,0,33,0
+773,Sep 2025,Dark,Monthly,Organic,Whole bean,4.4,0,28,1
+774,Mar 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.4,0,22,0
+775,Jan 2025,Dark,Every 2 weeks,Discount code,Ground,4.0,1,20,0
+776,Jan 2026,Dark,Monthly,Gift,Whole bean,3.0,0,30,0
+777,Mar 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,2,18,0
+778,Feb 2026,Light,Monthly,Discount code,Whole bean,3.6,0,21,1
+779,May 2026,Dark,Every 2 weeks,Gift,Ground,3.9,0,24,1
+780,Nov 2025,Light,Every 2 weeks,Discount code,Whole bean,3.8,0,25,0
+781,Apr 2026,Medium,Every 2 weeks,Gift,Whole bean,4.5,3,20,1
+782,Apr 2025,Dark,Monthly,Discount code,Whole bean,3.2,2,35,1
+783,Nov 2025,Light,Weekly,Discount code,Whole bean,4.9,1,28,1
+784,Mar 2026,Medium,Every 2 weeks,Organic,Ground,4.9,2,16,0
+785,Jun 2026,Light,Weekly,Discount code,Ground,5.0,2,15,0
+786,Jul 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,2,26,0
+787,Mar 2025,Light,Monthly,Gift,Ground,4.5,3,16,0
+788,Apr 2025,Medium,Monthly,Discount code,Whole bean,4.3,2,30,0
+789,Apr 2025,Light,Monthly,Organic,Whole bean,4.8,1,34,0
+790,Mar 2025,Light,Monthly,Organic,Ground,3.1,2,13,1
+791,Jan 2026,Light,Monthly,Discount code,Ground,3.9,2,25,0
+792,Feb 2026,Light,Monthly,Organic,Ground,3.2,1,28,0
+793,Jun 2026,Dark,Monthly,Discount code,Whole bean,5.0,0,18,0
+794,Mar 2026,Dark,Every 2 weeks,Organic,Ground,3.1,1,18,0
+795,Nov 2025,Light,Monthly,Discount code,Whole bean,5.0,0,14,0
+796,Jan 2026,Medium,Monthly,Gift,Whole bean,4.7,1,23,1
+797,Nov 2025,Medium,Monthly,Discount code,Ground,4.9,0,26,0
+798,Nov 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,3,20,0
+799,Jun 2025,Light,Monthly,Discount code,Whole bean,4.6,2,30,1
+800,Aug 2026,Medium,Every 2 weeks,Gift,Whole bean,3.5,1,16,1
+801,Dec 2026,Medium,Monthly,Organic,Whole bean,5.0,3,23,1
+802,Apr 2026,Medium,Monthly,Organic,Whole bean,3.6,1,15,0
+803,Sep 2026,Medium,Every 2 weeks,Organic,Ground,4.4,2,10,0
+804,Mar 2026,Dark,Monthly,Organic,Whole bean,2.4,1,16,1
+805,Jul 2026,Light,Every 2 weeks,Discount code,Whole bean,4.1,0,15,0
+806,Mar 2025,Dark,Every 2 weeks,Discount code,Ground,4.8,0,35,1
+807,Aug 2025,Dark,Monthly,Organic,Whole bean,4.2,0,36,1
+808,Jul 2026,Light,Weekly,Discount code,Ground,3.6,2,10,1
+809,Mar 2026,Dark,Monthly,Gift,Ground,3.8,2,34,0
+810,Aug 2025,Light,Weekly,Discount code,Ground,2.9,1,22,1
+811,Aug 2025,Dark,Every 2 weeks,Discount code,Ground,4.5,2,18,1
+812,Aug 2026,Medium,Monthly,Organic,Whole bean,4.2,3,25,0
+813,Nov 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.0,3,28,1
+814,Aug 2025,Medium,Every 2 weeks,Organic,Whole bean,4.5,0,10,0
+815,Dec 2025,Light,Every 2 weeks,Discount code,Whole bean,2.7,1,10,0
+816,Feb 2025,Light,Monthly,Discount code,Ground,3.2,0,27,1
+817,Jan 2026,Medium,Monthly,Discount code,Ground,3.8,0,23,0
+818,Oct 2026,Light,Monthly,Organic,Ground,4.4,1,33,0
+819,Feb 2026,Medium,Monthly,Gift,Ground,4.8,0,26,0
+820,Aug 2026,Light,Monthly,Organic,Ground,3.7,1,26,1
+821,Jan 2026,Dark,Every 2 weeks,Organic,Whole bean,4.7,0,17,0
+822,Aug 2025,Light,Every 2 weeks,Gift,Whole bean,4.1,2,17,0
+823,May 2026,Medium,Every 2 weeks,Discount code,Ground,3.5,2,19,1
+824,Dec 2025,Medium,Weekly,Organic,Ground,4.2,3,43,0
+825,Oct 2026,Medium,Monthly,Gift,Ground,3.5,2,17,0
+826,Mar 2025,Medium,Monthly,Discount code,Whole bean,3.6,3,31,1
+827,Mar 2025,Dark,Monthly,Discount code,Ground,3.3,0,16,1
+828,Jan 2026,Light,Weekly,Gift,Whole bean,4.4,0,10,1
+829,Feb 2025,Medium,Monthly,Organic,Whole bean,4.9,2,19,0
+830,Aug 2026,Medium,Every 2 weeks,Organic,Whole bean,4.3,1,27,0
+831,Jul 2025,Medium,Monthly,Discount code,Ground,3.6,0,33,0
+832,Aug 2026,Medium,Every 2 weeks,Organic,Whole bean,3.5,1,27,1
+833,May 2025,Light,Monthly,Organic,Ground,3.8,1,20,0
+834,Jan 2025,Medium,Every 2 weeks,Discount code,Ground,4.4,2,27,1
+835,Jun 2026,Dark,Every 2 weeks,Discount code,Ground,4.8,2,20,1
+836,Dec 2025,Dark,Monthly,Organic,Ground,3.6,1,16,0
+837,Feb 2025,Dark,Every 2 weeks,Discount code,Ground,3.7,0,28,1
+838,Apr 2026,Medium,Every 2 weeks,Organic,Whole bean,3.7,1,27,0
+839,Sep 2026,Dark,Every 2 weeks,Gift,Whole bean,3.9,3,22,1
+840,Aug 2025,Dark,Every 2 weeks,Gift,Ground,4.2,2,10,0
+841,Jun 2025,Dark,Monthly,Gift,Whole bean,3.9,0,16,0
+842,Apr 2025,Dark,Monthly,Discount code,Ground,3.9,1,17,0
+843,Mar 2025,Light,Monthly,Gift,Ground,4.8,0,14,0
+844,Dec 2025,Medium,Every 2 weeks,Discount code,Ground,3.3,3,31,1
+845,Jul 2026,Light,Every 2 weeks,Organic,Ground,2.8,2,23,1
+846,Jan 2026,Dark,Monthly,Gift,Ground,4.5,3,20,1
+847,Oct 2025,Dark,Every 2 weeks,Organic,Ground,4.2,4,28,1
+848,Nov 2025,Medium,Every 2 weeks,Gift,Ground,3.4,0,32,1
+849,Oct 2026,Light,Monthly,Discount code,Ground,3.2,1,21,1
+850,Apr 2026,Light,Monthly,Discount code,Ground,3.8,2,31,0
+851,Feb 2026,Light,Monthly,Organic,Ground,3.2,5,22,1
+852,Oct 2026,Medium,Every 2 weeks,Organic,Ground,3.3,1,28,1
+853,Apr 2026,Light,Monthly,Discount code,Ground,3.2,1,34,1
+854,Jul 2025,Dark,Monthly,Discount code,Ground,4.7,0,13,0
+855,Feb 2026,Dark,Weekly,Gift,Ground,5.0,2,24,1
+856,Oct 2026,Light,Every 2 weeks,Discount code,Ground,4.8,2,16,0
+857,Nov 2026,Dark,Every 2 weeks,Gift,Whole bean,4.2,3,18,0
+858,Jul 2025,Dark,Every 2 weeks,Discount code,Ground,4.0,1,12,0
+859,Oct 2026,Dark,Every 2 weeks,Organic,Ground,4.3,4,33,0
+860,Dec 2026,Dark,Monthly,Gift,Whole bean,3.0,0,29,1
+861,Dec 2025,Medium,Every 2 weeks,Organic,Whole bean,3.7,4,18,1
+862,Nov 2025,Medium,Every 2 weeks,Organic,Whole bean,4.7,1,36,0
+863,Sep 2025,Dark,Every 2 weeks,Gift,Whole bean,4.5,0,14,1
+864,May 2026,Medium,Monthly,Organic,Ground,3.7,1,20,1
+865,Apr 2026,Medium,Monthly,Organic,Whole bean,4.7,2,27,0
+866,Jul 2026,Medium,Monthly,Discount code,Whole bean,3.0,2,14,0
+867,Oct 2025,Light,Every 2 weeks,Organic,Ground,4.7,0,10,0
+868,Sep 2026,Medium,Every 2 weeks,Gift,Ground,4.7,1,10,0
+869,Oct 2026,Medium,Monthly,Discount code,Whole bean,4.1,2,19,1
+870,Jan 2026,Medium,Monthly,Gift,Ground,4.7,2,27,0
+871,Apr 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.2,1,17,1
+872,Nov 2026,Dark,Monthly,Gift,Ground,4.5,0,37,0
+873,Sep 2026,Light,Weekly,Organic,Ground,3.4,0,42,0
+874,Feb 2025,Light,Monthly,Gift,Whole bean,4.1,2,32,0
+875,May 2025,Light,Every 2 weeks,Discount code,Whole bean,4.6,1,30,1
+876,May 2025,Dark,Every 2 weeks,Organic,Whole bean,3.7,3,25,1
+877,Jan 2026,Light,Monthly,Gift,Whole bean,3.1,2,38,1
+878,Dec 2026,Dark,Monthly,Discount code,Ground,4.6,4,31,1
+879,Oct 2026,Light,Monthly,Organic,Whole bean,4.5,1,22,1
+880,Sep 2025,Medium,Monthly,Discount code,Ground,3.4,3,16,1
+881,Aug 2025,Medium,Monthly,Organic,Whole bean,4.0,0,10,0
+882,May 2026,Medium,Monthly,Discount code,Ground,4.8,2,28,1
+883,Feb 2026,Medium,Weekly,Gift,Ground,5.0,0,10,0
+884,Sep 2025,Light,Monthly,Gift,Ground,4.5,1,20,0
+885,Aug 2026,Light,Every 2 weeks,Organic,Ground,3.6,0,19,0
+886,Sep 2026,Dark,Monthly,Organic,Ground,3.9,1,28,0
+887,Jun 2026,Light,Monthly,Gift,Whole bean,3.5,1,16,0
+888,Sep 2025,Medium,Weekly,Organic,Ground,3.7,1,29,1
+889,Nov 2026,Light,Monthly,Gift,Ground,5.0,1,34,0
+890,Mar 2025,Light,Every 2 weeks,Gift,Ground,2.7,2,27,0
+891,Jan 2026,Medium,Every 2 weeks,Organic,Ground,4.1,0,27,1
+892,Apr 2026,Medium,Weekly,Discount code,Ground,4.4,0,39,1
+893,Oct 2025,Dark,Monthly,Organic,Whole bean,3.7,3,18,1
+894,Mar 2026,Medium,Monthly,Gift,Ground,5.0,1,22,0
+895,Jul 2025,Dark,Monthly,Organic,Ground,4.4,1,30,1
+896,Mar 2025,Dark,Monthly,Gift,Ground,3.4,0,13,0
+897,Oct 2025,Medium,Every 2 weeks,Discount code,Ground,4.5,1,24,0
+898,Jan 2026,Medium,Weekly,Gift,Whole bean,3.2,0,28,0
+899,Jan 2025,Medium,Monthly,Organic,Whole bean,4.1,1,25,0
+900,Jun 2025,Dark,Monthly,Gift,Whole bean,4.1,0,38,1
+901,Apr 2025,Light,Every 2 weeks,Discount code,Ground,4.6,1,10,1
+902,May 2026,Dark,Weekly,Discount code,Ground,3.5,2,34,1
+903,Dec 2025,Medium,Monthly,Discount code,Whole bean,4.6,1,20,0
+904,Jun 2026,Light,Every 2 weeks,Gift,Ground,3.6,1,24,1
+905,Jan 2026,Dark,Weekly,Discount code,Ground,5.0,0,19,0
+906,Nov 2026,Medium,Every 2 weeks,Organic,Whole bean,3.8,4,14,1
+907,Mar 2025,Light,Weekly,Discount code,Whole bean,4.8,4,10,1
+908,Jul 2026,Medium,Every 2 weeks,Organic,Ground,3.6,3,16,1
+909,Feb 2025,Light,Every 2 weeks,Discount code,Ground,5.0,2,10,0
+910,Jan 2026,Light,Every 2 weeks,Discount code,Whole bean,4.2,0,20,0
+911,Feb 2025,Medium,Weekly,Discount code,Ground,3.8,1,13,1
+912,Oct 2025,Dark,Every 2 weeks,Organic,Ground,4.6,0,27,0
+913,Nov 2025,Light,Monthly,Organic,Ground,4.5,0,29,0
+914,Sep 2025,Dark,Every 2 weeks,Discount code,Whole bean,3.5,3,22,0
+915,Nov 2026,Medium,Every 2 weeks,Discount code,Ground,4.6,0,23,0
+916,Jun 2025,Medium,Every 2 weeks,Organic,Whole bean,4.8,3,17,0
+917,Mar 2026,Medium,Every 2 weeks,Organic,Whole bean,3.5,0,23,0
+918,Jul 2026,Medium,Every 2 weeks,Organic,Ground,3.7,1,10,1
+919,Jun 2026,Medium,Monthly,Discount code,Ground,4.2,1,30,0
+920,Aug 2026,Medium,Every 2 weeks,Organic,Whole bean,3.6,2,25,0
+921,Apr 2026,Medium,Every 2 weeks,Organic,Ground,4.8,2,23,0
+922,Jun 2025,Light,Weekly,Discount code,Ground,3.2,2,21,1
+923,Oct 2026,Dark,Every 2 weeks,Gift,Whole bean,3.5,1,27,0
+924,Dec 2025,Medium,Weekly,Organic,Whole bean,4.2,3,22,0
+925,May 2026,Medium,Monthly,Discount code,Ground,4.0,2,21,0
+926,Dec 2026,Medium,Monthly,Organic,Ground,4.7,3,32,0
+927,Jan 2025,Light,Weekly,Gift,Ground,3.7,0,28,1
+928,Oct 2025,Medium,Monthly,Discount code,Ground,3.3,4,16,0
+929,Dec 2026,Medium,Monthly,Gift,Ground,4.1,1,20,1
+930,Aug 2025,Light,Every 2 weeks,Gift,Ground,3.7,0,16,0
+931,Mar 2025,Dark,Every 2 weeks,Organic,Ground,3.2,0,11,1
+932,Jan 2025,Medium,Monthly,Gift,Whole bean,4.3,0,20,0
+933,Apr 2025,Medium,Every 2 weeks,Organic,Whole bean,4.6,1,28,0
+934,Mar 2025,Light,Monthly,Organic,Ground,5.0,0,26,0
+935,Dec 2026,Medium,Monthly,Discount code,Ground,3.8,2,30,1
+936,Sep 2026,Light,Monthly,Organic,Ground,4.4,1,30,0
+937,Mar 2026,Medium,Every 2 weeks,Gift,Whole bean,4.1,2,18,0
+938,Apr 2025,Dark,Every 2 weeks,Discount code,Whole bean,3.6,0,33,1
+939,Jan 2025,Dark,Every 2 weeks,Discount code,Whole bean,4.1,0,31,0
+940,Jun 2026,Dark,Every 2 weeks,Organic,Ground,4.7,1,32,0
+941,Mar 2025,Medium,Every 2 weeks,Gift,Whole bean,4.1,0,18,0
+942,Oct 2026,Light,Monthly,Organic,Ground,3.1,2,20,1
+943,May 2026,Dark,Monthly,Organic,Ground,2.6,3,15,1
+944,May 2025,Medium,Every 2 weeks,Organic,Whole bean,4.1,2,39,1
+945,Mar 2025,Dark,Monthly,Organic,Ground,4.4,3,25,0
+946,Oct 2026,Dark,Every 2 weeks,Gift,Whole bean,3.8,1,24,0
+947,Jul 2025,Dark,Monthly,Gift,Whole bean,3.5,3,10,0
+948,Jun 2026,Medium,Monthly,Gift,Ground,5.0,2,24,0
+949,Feb 2026,Dark,Weekly,Organic,Whole bean,4.4,2,36,0
+950,Jun 2026,Medium,Monthly,Organic,Ground,5.0,1,22,0
+951,Sep 2026,Light,Monthly,Gift,Ground,3.7,0,17,0
+952,Feb 2025,Medium,Monthly,Organic,Whole bean,4.6,1,12,0
+953,Jul 2026,Light,Monthly,Discount code,Ground,4.7,0,21,0
+954,Feb 2025,Medium,Weekly,Gift,Ground,4.4,1,27,0
+955,Apr 2026,Medium,Weekly,Organic,Ground,4.0,1,21,1
+956,Jan 2025,Medium,Monthly,Discount code,Whole bean,4.1,2,19,0
+957,Mar 2025,Light,Monthly,Organic,Whole bean,4.7,2,31,0
+958,Mar 2025,Dark,Every 2 weeks,Organic,Whole bean,4.4,0,30,0
+959,Dec 2025,Medium,Every 2 weeks,Organic,Whole bean,3.9,1,17,0
+960,Nov 2026,Light,Every 2 weeks,Gift,Ground,5.0,1,23,0
+961,Oct 2026,Medium,Weekly,Organic,Whole bean,2.9,1,29,1
+962,Jan 2025,Light,Every 2 weeks,Gift,Ground,3.8,1,15,1
+963,May 2026,Medium,Every 2 weeks,Gift,Ground,3.7,0,10,0
+964,Mar 2025,Light,Every 2 weeks,Organic,Ground,5.0,0,32,0
+965,Mar 2025,Medium,Weekly,Organic,Whole bean,4.6,2,10,0
+966,Feb 2026,Medium,Every 2 weeks,Organic,Ground,4.7,0,21,0
+967,Jan 2026,Light,Monthly,Discount code,Ground,4.4,0,20,1
+968,Aug 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.8,1,21,0
+969,Jan 2025,Medium,Every 2 weeks,Organic,Ground,3.1,2,21,0
+970,Nov 2026,Dark,Weekly,Discount code,Whole bean,4.1,0,31,1
+971,Sep 2025,Dark,Monthly,Organic,Ground,3.0,1,17,0
+972,Jun 2025,Dark,Weekly,Organic,Whole bean,3.7,2,16,1
+973,Sep 2026,Dark,Every 2 weeks,Organic,Ground,5.0,2,18,0
+974,Jun 2026,Light,Every 2 weeks,Gift,Ground,4.5,0,19,1
+975,Jul 2025,Light,Every 2 weeks,Discount code,Whole bean,3.8,0,36,1
+976,Sep 2026,Medium,Every 2 weeks,Gift,Whole bean,5.0,0,29,0
+977,Nov 2026,Light,Monthly,Discount code,Ground,3.1,0,31,1
+978,Mar 2025,Dark,Monthly,Gift,Ground,3.5,1,20,1
+979,Jun 2026,Light,Weekly,Discount code,Ground,4.5,2,16,1
+980,Sep 2025,Light,Weekly,Gift,Whole bean,3.9,1,18,0
+981,Mar 2025,Dark,Every 2 weeks,Organic,Whole bean,2.8,0,11,0
+982,Dec 2026,Medium,Monthly,Discount code,Whole bean,4.9,1,19,0
+983,Jul 2025,Dark,Every 2 weeks,Discount code,Whole bean,3.6,1,22,1
+984,Oct 2026,Dark,Weekly,Gift,Ground,3.4,0,15,0
+985,Oct 2026,Light,Every 2 weeks,Organic,Whole bean,4.2,4,19,1
+986,Mar 2025,Medium,Every 2 weeks,Discount code,Ground,3.8,0,15,0
+987,Jul 2025,Medium,Every 2 weeks,Discount code,Whole bean,5.0,1,36,1
+988,Jan 2025,Medium,Every 2 weeks,Organic,Ground,4.1,1,14,0
+989,Oct 2025,Medium,Every 2 weeks,Gift,Ground,4.6,1,14,0
+990,Feb 2025,Dark,Monthly,Gift,Ground,4.1,2,27,0
+991,Jan 2026,Light,Monthly,Discount code,Ground,3.9,4,25,0
+992,Feb 2025,Dark,Weekly,Organic,Whole bean,4.5,1,26,1
+993,Aug 2025,Light,Monthly,Discount code,Ground,4.6,3,10,0
+994,Jun 2025,Medium,Monthly,Gift,Ground,3.6,2,15,0
+995,Apr 2026,Light,Every 2 weeks,Discount code,Ground,4.7,3,40,0
+996,Jun 2025,Medium,Monthly,Organic,Ground,4.0,0,19,0
+997,Jan 2026,Dark,Every 2 weeks,Discount code,Ground,3.9,1,19,0
+998,Mar 2025,Light,Monthly,Discount code,Ground,3.7,0,23,0
+999,Dec 2026,Light,Every 2 weeks,Discount code,Whole bean,3.9,0,19,0
+1000,May 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.7,3,21,0
+1001,Aug 2026,Medium,Weekly,Organic,Ground,3.2,1,16,0
+1002,Jul 2026,Medium,Weekly,Discount code,Whole bean,4.3,3,24,1
+1003,Jun 2025,Medium,Monthly,Organic,Ground,4.8,0,37,1
+1004,May 2026,Light,Monthly,Discount code,Ground,4.0,0,21,1
+1005,Jul 2025,Light,Every 2 weeks,Gift,Whole bean,3.5,3,20,1
+1006,Jun 2025,Light,Every 2 weeks,Discount code,Whole bean,4.8,1,19,0
+1007,Mar 2026,Medium,Monthly,Organic,Whole bean,4.0,1,23,1
+1008,Jan 2026,Medium,Every 2 weeks,Discount code,Ground,3.7,0,27,0
+1009,Feb 2026,Light,Monthly,Discount code,Whole bean,4.0,2,14,0
+1010,Dec 2025,Medium,Every 2 weeks,Discount code,Whole bean,4.2,1,28,0
+1011,Jul 2025,Dark,Monthly,Organic,Whole bean,3.6,0,28,0
+1012,Feb 2026,Light,Every 2 weeks,Gift,Ground,4.2,2,30,1
+1013,Oct 2026,Light,Every 2 weeks,Discount code,Whole bean,4.3,2,19,0
+1014,May 2025,Dark,Every 2 weeks,Organic,Ground,4.1,1,26,0
+1015,Dec 2026,Medium,Weekly,Organic,Whole bean,4.9,1,24,1
+1016,Apr 2026,Medium,Monthly,Organic,Whole bean,4.1,0,31,0
+1017,May 2025,Light,Weekly,Discount code,Ground,5.0,1,14,0
+1018,Jan 2025,Light,Monthly,Discount code,Whole bean,4.6,2,27,0
+1019,May 2025,Dark,Every 2 weeks,Discount code,Ground,5.0,3,24,1
+1020,Aug 2026,Medium,Every 2 weeks,Gift,Whole bean,4.0,0,29,0
+1021,Sep 2025,Light,Monthly,Gift,Ground,4.5,1,13,0
+1022,Mar 2025,Light,Monthly,Gift,Whole bean,3.4,3,27,1
+1023,Feb 2026,Dark,Monthly,Gift,Ground,4.0,1,25,1
+1024,Aug 2026,Light,Monthly,Organic,Whole bean,4.7,3,26,0
+1025,Oct 2025,Medium,Weekly,Discount code,Ground,4.5,1,16,1
+1026,Sep 2025,Medium,Weekly,Discount code,Ground,3.8,0,39,1
+1027,Aug 2026,Medium,Every 2 weeks,Discount code,Whole bean,3.5,2,20,1
+1028,Aug 2026,Medium,Monthly,Discount code,Whole bean,3.7,0,25,0
+1029,Sep 2025,Medium,Every 2 weeks,Organic,Ground,4.1,0,27,0
+1030,Feb 2025,Light,Monthly,Discount code,Whole bean,4.6,1,23,0
+1031,Jan 2025,Light,Monthly,Gift,Whole bean,3.4,4,10,1
+1032,Jan 2026,Dark,Monthly,Organic,Ground,3.7,2,22,0
+1033,Dec 2025,Light,Every 2 weeks,Organic,Ground,3.7,3,33,0
+1034,Nov 2025,Light,Weekly,Organic,Ground,4.2,0,17,0
+1035,Jul 2025,Medium,Every 2 weeks,Discount code,Whole bean,3.5,2,27,0
+1036,Nov 2025,Medium,Monthly,Discount code,Ground,4.8,1,10,0
+1037,Nov 2025,Medium,Every 2 weeks,Organic,Whole bean,2.9,2,17,1
+1038,Jul 2025,Medium,Every 2 weeks,Discount code,Ground,4.6,1,10,0
+1039,Apr 2026,Dark,Monthly,Organic,Whole bean,4.5,2,32,0
+1040,Nov 2025,Medium,Weekly,Gift,Whole bean,3.1,1,11,1
+1041,Apr 2025,Dark,Monthly,Gift,Whole bean,3.6,1,30,1
+1042,Apr 2026,Medium,Weekly,Discount code,Whole bean,5.0,1,38,0
+1043,Feb 2025,Dark,Weekly,Gift,Ground,4.0,0,14,1
+1044,Jan 2025,Medium,Every 2 weeks,Organic,Ground,5.0,0,10,0
+1045,Jul 2025,Light,Monthly,Discount code,Ground,4.7,0,12,1
+1046,Jun 2026,Medium,Every 2 weeks,Discount code,Ground,5.0,2,41,1
+1047,Jul 2026,Dark,Every 2 weeks,Discount code,Ground,5.0,2,18,0
+1048,May 2026,Light,Every 2 weeks,Organic,Whole bean,5.0,0,10,1
+1049,Jun 2026,Medium,Monthly,Discount code,Ground,3.2,1,10,1
+1050,Jul 2025,Dark,Monthly,Discount code,Ground,4.1,0,24,1
+1051,Apr 2025,Dark,Weekly,Gift,Whole bean,4.8,0,23,0
+1052,Nov 2026,Light,Monthly,Discount code,Whole bean,3.9,1,19,0
+1053,Jan 2025,Light,Monthly,Organic,Whole bean,4.6,1,33,1
+1054,Jun 2025,Dark,Every 2 weeks,Gift,Ground,3.8,1,25,0
+1055,Dec 2025,Medium,Weekly,Organic,Ground,3.8,0,11,0
+1056,Nov 2026,Light,Monthly,Organic,Whole bean,3.1,0,27,0
+1057,Nov 2026,Medium,Monthly,Gift,Ground,4.5,0,29,0
+1058,Sep 2025,Light,Every 2 weeks,Gift,Ground,3.8,2,39,1
+1059,Feb 2026,Medium,Monthly,Organic,Ground,5.0,2,25,0
+1060,Nov 2026,Medium,Monthly,Gift,Ground,4.1,3,22,0
+1061,Jan 2025,Medium,Every 2 weeks,Organic,Ground,3.9,0,20,0
+1062,Feb 2025,Light,Monthly,Discount code,Ground,5.0,2,16,1
+1063,Jun 2025,Medium,Every 2 weeks,Discount code,Ground,4.3,2,16,0
+1064,Apr 2025,Light,Every 2 weeks,Organic,Whole bean,4.3,1,32,1
+1065,Oct 2026,Medium,Every 2 weeks,Discount code,Whole bean,4.2,3,20,1
+1066,Jul 2025,Light,Monthly,Discount code,Whole bean,4.0,1,30,1
+1067,Oct 2025,Dark,Monthly,Organic,Ground,4.9,1,18,0
+1068,Jan 2026,Dark,Every 2 weeks,Gift,Ground,4.9,0,15,0
+1069,Apr 2025,Light,Every 2 weeks,Organic,Ground,4.3,0,16,0
+1070,Mar 2025,Medium,Every 2 weeks,Discount code,Whole bean,3.8,2,33,1
+1071,Aug 2026,Dark,Weekly,Organic,Whole bean,3.9,2,14,0
+1072,Jun 2025,Medium,Monthly,Discount code,Ground,4.2,2,27,0
+1073,Feb 2026,Light,Weekly,Gift,Ground,4.2,2,28,0
+1074,Feb 2025,Light,Every 2 weeks,Gift,Whole bean,3.6,3,18,1
+1075,Sep 2025,Dark,Every 2 weeks,Discount code,Ground,4.6,0,28,0
+1076,Sep 2025,Dark,Weekly,Gift,Whole bean,3.1,0,29,1
+1077,Oct 2025,Dark,Monthly,Discount code,Ground,3.4,1,17,0
+1078,Nov 2025,Dark,Monthly,Organic,Whole bean,3.8,1,21,1
+1079,Sep 2025,Medium,Monthly,Organic,Whole bean,4.2,0,29,0
+1080,Dec 2025,Light,Monthly,Organic,Ground,4.0,1,28,1
+1081,Aug 2026,Medium,Every 2 weeks,Discount code,Ground,3.4,1,23,1
+1082,May 2026,Medium,Every 2 weeks,Organic,Ground,3.0,3,36,0
+1083,Nov 2025,Light,Weekly,Organic,Whole bean,3.9,1,31,0
+1084,Mar 2026,Light,Monthly,Gift,Whole bean,5.0,0,35,0
+1085,Sep 2025,Light,Monthly,Gift,Whole bean,4.3,1,25,0
+1086,Feb 2025,Medium,Every 2 weeks,Organic,Ground,2.8,2,18,1
+1087,Jul 2025,Dark,Weekly,Organic,Whole bean,4.8,3,28,1
+1088,Sep 2025,Medium,Monthly,Organic,Whole bean,4.3,3,10,0
+1089,Dec 2025,Medium,Every 2 weeks,Organic,Whole bean,4.6,2,15,0
+1090,Sep 2025,Dark,Monthly,Discount code,Ground,3.9,2,19,1
+1091,Sep 2026,Light,Monthly,Organic,Ground,4.3,2,22,0
+1092,Dec 2025,Medium,Monthly,Discount code,Ground,4.4,1,35,1
+1093,Jun 2026,Dark,Monthly,Organic,Whole bean,3.9,0,34,0
+1094,Jun 2025,Medium,Weekly,Gift,Whole bean,4.1,3,10,1
+1095,Jun 2026,Medium,Monthly,Organic,Whole bean,4.3,1,24,0
+1096,Jan 2025,Dark,Weekly,Gift,Ground,3.5,2,22,1
+1097,Jan 2025,Light,Every 2 weeks,Organic,Whole bean,4.4,1,28,0
+1098,Oct 2025,Medium,Monthly,Organic,Whole bean,3.6,1,13,0
+1099,Feb 2025,Light,Every 2 weeks,Discount code,Ground,3.8,3,15,1
+1100,Nov 2025,Dark,Weekly,Gift,Ground,2.5,0,29,1

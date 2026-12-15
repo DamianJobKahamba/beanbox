@@ -1,0 +1,11 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Roast: Medium vs Light,0.968,0.715,1.31,0.8323
+Roast: Dark vs Light,1.291,0.913,1.825,0.1478
+Delivery cadence: Every 2 weeks vs Weekly,0.478,0.327,0.7,0.0001
+Delivery cadence: Monthly vs Weekly,0.387,0.264,0.566,0.0
+Acquisition: Organic vs Discount code,0.619,0.458,0.838,0.0019
+Acquisition: Gift vs Discount code,0.792,0.569,1.102,0.1665
+Grind: Ground vs Whole bean,0.944,0.729,1.221,0.6589
+Average rating given (per +1 SD = 0.6 stars),0.569,0.497,0.651,0.0
+Delivery delay (per +1 SD = 1.1 days),1.442,1.267,1.642,0.0
+First-box order value (per +1 SD = 7.6 $),1.182,1.038,1.347,0.0116
